@@ -15,3 +15,23 @@ The shield is the everyday mark of affiliation; the full coat of arms on the car
 Shield alt text: Gold-edged purple heraldic shield bearing a cream-coloured, bespectacled smiling cat and nineteen five-pointed gold stars.
 
 The shield is a hand-drawn vector reconstruction of the approved ceremonial crest, simplified for scalable use. The original kitty logo is part of our lineage and retained with permission.
+
+## Repository cards
+
+Social preview cards for the ecosystem repositories, one family with a shared frame, the shield and the org's typefaces, and an emblem drawn from each repository's role.
+
+| Folder | Card |
+| --- | --- |
+| `repositories/wayfinder/` | Compass rose with cat ears: architectural direction |
+| `repositories/spec-kitty/` | Mission board with lanes over branching worktrees: coordinated agent work |
+| `repositories/spec-kitty-charter/` | Built-in, org and project layers resolving into a charter seal: governance in context |
+| `repositories/open-packs/` | Stacked pack crates with their names: reusable ways of working |
+| `repositories/spec-kitty-events/` | Numbered event envelopes reduced into a state snapshot: the record of what happened |
+| `repositories/doc-kitty/` | Open book sending out sitemap, RSS, llms.txt and an agent API: published knowledge |
+
+Each folder holds `card.svg` (the source) and `<repository>-social-preview.png` (1280 × 640, under 1 MB, for the repository's social preview setting). To rebuild them from the repository root:
+
+```bash
+node assets/repositories/build.mjs      # renders card.svg and the PNG with Playwright Chromium
+python3 assets/repositories/compress.py  # quantises the PNGs with Pillow
+```

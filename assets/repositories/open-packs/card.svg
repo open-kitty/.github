@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+<title id="t">Open Packs — Open Kitty</title>
+<desc id="d">Social preview card for open-kitty/open-packs. Open, free Charter Packs. Stacked isometric pack crates labelled foundation, writing, testing, architecture, python and qa. The Open Kitty shield sits above the name.</desc>
+<defs>
+  <radialGradient id="c-bg" cx=".74" cy=".5" r=".7"><stop offset="0" stop-color="#4A1763"/><stop offset=".55" stop-color="#2A1038"/><stop offset="1" stop-color="#150A1F"/></radialGradient>
+  <radialGradient id="c-left" cx=".05" cy=".1" r=".6"><stop offset="0" stop-color="#5A1A6E" stop-opacity=".55"/><stop offset="1" stop-color="#5A1A6E" stop-opacity="0"/></radialGradient>
+  <linearGradient id="c-title" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FFF1B3"/><stop offset="1" stop-color="#F5C542"/></linearGradient>
+  <linearGradient id="c-gold-fill" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#FFE78A"/><stop offset=".55" stop-color="#F5C542"/><stop offset="1" stop-color="#C98A1E"/></linearGradient>
+  <filter id="c-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 0.35  0 1 0 0 0.2  0 0 1 0 0  0 0 0 .7 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="c-glow-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10" result="b"/><feColorMatrix in="b" type="matrix" values="0 0 0 0 0.96  0 0 0 0 0.75  0 0 0 0 0.26  0 0 0 .28 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="c-tex" width="44" height="25.4" patternUnits="userSpaceOnUse"><path d="M 0,0 L 22,12.7 L 44,0 M 22,12.7 V 25.4" fill="none" stroke="#B98AD0" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1280" height="640" fill="url(#c-bg)"/>
+<rect width="1280" height="640" fill="url(#c-left)"/>
+<rect width="1280" height="640" fill="url(#c-tex)"/>
+<g fill="none" stroke="#E8B756" stroke-linecap="round">
+  <rect x="22" y="22" width="1236" height="596" rx="6" stroke-opacity=".35" stroke-width="1.2"/>
+  <path d="M 22,70 V 22 H 70 M 1210,22 H 1258 V 70 M 1258,570 V 618 H 1210 M 70,618 H 22 V 570" stroke-width="3" stroke-opacity=".9"/>
+</g>
+<svg x="92" y="66" width="52" height="57" viewBox="320 410 614 674" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#FFF1A2"/>
+      <stop offset=".18" stop-color="#FFCE2F"/>
+      <stop offset=".43" stop-color="#E9A31B"/>
+      <stop offset=".60" stop-color="#FFE56A"/>
+      <stop offset=".80" stop-color="#F6C12B"/>
+      <stop offset="1" stop-color="#BA7113"/>
+    </linearGradient>
+    <radialGradient id="field" cx=".49" cy=".35" r=".75">
+      <stop offset="0" stop-color="#8C1C93"/>
+      <stop offset=".59" stop-color="#74127F"/>
+      <stop offset="1" stop-color="#4B0C61"/>
+    </radialGradient>
+    <linearGradient id="star-gold" x1="0" x2=".8" y1="0" y2="1">
+      <stop offset="0" stop-color="#FFF070"/>
+      <stop offset="1" stop-color="#FFD028"/>
+    </linearGradient>
+    <pattern id="engraving" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-36)">
+      <path d="M 0,0 V 5" stroke="#E4A5E8" stroke-opacity=".09" stroke-width=".8"/>
+    </pattern>
+  </defs>
+  <g id="shield">
+    <path id="gold-border" d="M 330,455 C 376,486 510,465 627,420 C 744,465 878,486 924,455 L 907,727 C 900,881 807,983 627,1074 C 447,983 354,881 347,727 Z" fill="url(#gold)" stroke="#27121C" stroke-width="5" stroke-linejoin="round"/>
+    <path id="gold-highlight" d="M 340,466 C 387,490 514,466 627,431 C 740,466 867,490 914,466 L 895,727 C 888,873 800,974 627,1063 C 454,974 366,873 359,727 Z" fill="none" stroke="#FFF0A0" stroke-width="3.5" stroke-linejoin="round"/>
+    <path id="purple-field" d="M 355,482 C 412,494 519,466 627,444 C 735,466 842,494 899,482 L 883,725 C 876,865 790,961 627,1048 C 464,961 378,865 371,725 Z" fill="url(#field)" stroke="#713811" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 355,482 C 412,494 519,466 627,444 C 735,466 842,494 899,482 L 883,725 C 876,865 790,961 627,1048 C 464,961 378,865 371,725 Z" fill="url(#engraving)" stroke="none"/>
+    <path d="M 355,482 C 412,494 519,466 627,444 C 735,466 842,494 899,482 L 883,725 C 876,865 790,961 627,1048 C 464,961 378,865 371,725 Z" fill="none" stroke="#FFE25A" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g id="nineteen-stars" fill="url(#star-gold)" stroke="#4E1839" stroke-width="1.7" stroke-linejoin="round">
+    <path d="M 403.00,506.00 L 408.88,522.91 L 426.78,523.27 L 412.51,534.09 L 417.69,551.23 L 403.00,541.00 L 388.31,551.23 L 393.49,534.09 L 379.22,523.27 L 397.12,522.91 Z"/>
+<path d="M 532.00,474.00 L 537.88,490.91 L 555.78,491.27 L 541.51,502.09 L 546.69,519.23 L 532.00,509.00 L 517.31,519.23 L 522.49,502.09 L 508.22,491.27 L 526.12,490.91 Z"/>
+<path d="M 627.00,493.00 L 633.35,511.26 L 652.68,511.66 L 637.27,523.34 L 642.87,541.84 L 627.00,530.80 L 611.13,541.84 L 616.73,523.34 L 601.32,511.66 L 620.65,511.26 Z"/>
+<path d="M 722.00,474.00 L 727.88,490.91 L 745.78,491.27 L 731.51,502.09 L 736.69,519.23 L 722.00,509.00 L 707.31,519.23 L 712.49,502.09 L 698.22,491.27 L 716.12,490.91 Z"/>
+<path d="M 850.00,506.00 L 855.88,522.91 L 873.78,523.27 L 859.51,534.09 L 864.69,551.23 L 850.00,541.00 L 835.31,551.23 L 840.49,534.09 L 826.22,523.27 L 844.12,522.91 Z"/>
+<path d="M 573.00,531.00 L 577.47,543.85 L 591.07,544.13 L 580.23,552.35 L 584.17,565.37 L 573.00,557.60 L 561.83,565.37 L 565.77,552.35 L 554.93,544.13 L 568.53,543.85 Z"/>
+<path d="M 680.00,531.00 L 684.47,543.85 L 698.07,544.13 L 687.23,552.35 L 691.17,565.37 L 680.00,557.60 L 668.83,565.37 L 672.77,552.35 L 661.93,544.13 L 675.53,543.85 Z"/>
+<path d="M 411.00,586.00 L 416.64,602.23 L 433.83,602.58 L 420.13,612.97 L 425.11,629.42 L 411.00,619.60 L 396.89,629.42 L 401.87,612.97 L 388.17,602.58 L 405.36,602.23 Z"/>
+<path d="M 840.00,586.00 L 845.64,602.23 L 862.83,602.58 L 849.13,612.97 L 854.11,629.42 L 840.00,619.60 L 825.89,629.42 L 830.87,612.97 L 817.17,602.58 L 834.36,602.23 Z"/>
+<path d="M 394.00,656.00 L 399.64,672.23 L 416.83,672.58 L 403.13,682.97 L 408.11,699.42 L 394.00,689.60 L 379.89,699.42 L 384.87,682.97 L 371.17,672.58 L 388.36,672.23 Z"/>
+<path d="M 856.00,656.00 L 861.64,672.23 L 878.83,672.58 L 865.13,682.97 L 870.11,699.42 L 856.00,689.60 L 841.89,699.42 L 846.87,682.97 L 833.17,672.58 L 850.36,672.23 Z"/>
+<path d="M 449.00,836.00 L 454.64,852.23 L 471.83,852.58 L 458.13,862.97 L 463.11,879.42 L 449.00,869.60 L 434.89,879.42 L 439.87,862.97 L 426.17,852.58 L 443.36,852.23 Z"/>
+<path d="M 803.00,836.00 L 808.64,852.23 L 825.83,852.58 L 812.13,862.97 L 817.11,879.42 L 803.00,869.60 L 788.89,879.42 L 793.87,862.97 L 780.17,852.58 L 797.36,852.23 Z"/>
+<path d="M 505.00,887.00 L 510.88,903.91 L 528.78,904.27 L 514.51,915.09 L 519.69,932.23 L 505.00,922.00 L 490.31,932.23 L 495.49,915.09 L 481.22,904.27 L 499.12,903.91 Z"/>
+<path d="M 746.00,887.00 L 751.88,903.91 L 769.78,904.27 L 755.51,915.09 L 760.69,932.23 L 746.00,922.00 L 731.31,932.23 L 736.49,915.09 L 722.22,904.27 L 740.12,903.91 Z"/>
+<path d="M 558.00,932.00 L 563.64,948.23 L 580.83,948.58 L 567.13,958.97 L 572.11,975.42 L 558.00,965.60 L 543.89,975.42 L 548.87,958.97 L 535.17,948.58 L 552.36,948.23 Z"/>
+<path d="M 694.00,932.00 L 699.64,948.23 L 716.83,948.58 L 703.13,958.97 L 708.11,975.42 L 694.00,965.60 L 679.89,975.42 L 684.87,958.97 L 671.17,948.58 L 688.36,948.23 Z"/>
+<path d="M 627.00,911.00 L 632.88,927.91 L 650.78,928.27 L 636.51,939.09 L 641.69,956.23 L 627.00,946.00 L 612.31,956.23 L 617.49,939.09 L 603.22,928.27 L 621.12,927.91 Z"/>
+<path d="M 627.00,973.00 L 632.88,989.91 L 650.78,990.27 L 636.51,1001.09 L 641.69,1018.23 L 627.00,1008.00 L 612.31,1018.23 L 617.49,1001.09 L 603.22,990.27 L 621.12,989.91 Z"/>
+  </g>
+  <g id="heritage-kitty" fill="#FCF8ED" stroke="#170E10" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round">
+    <path id="cat-silhouette" d="M 464,654 C 448,620 447,559 470,517 C 482,510 531,548 563,596 C 601,582 652,581 694,596 C 727,550 770,511 784,517 C 808,559 811,620 791,654 C 808,678 816,710 813,743 C 810,803 770,856 720,879 C 666,904 588,905 535,880 C 482,856 442,804 438,744 C 435,710 444,680 464,654 Z"/>
+    <g id="forehead-stripes" fill="none">
+      <path d="M590,589 L597,625 M629,584 L629,625 M668,589 L662,625"/>
+    </g>
+    <g id="spectacles" fill="none">
+      <path d="M440,719 L475,719 M596,721 Q627,708 655,721 M777,719 L812,719"/>
+      <ellipse cx="535" cy="723" rx="60" ry="59"/>
+      <ellipse cx="716" cy="723" rx="60" ry="59"/>
+    </g>
+    <g id="eyes" fill="#170E10" stroke="none">
+      <ellipse cx="544" cy="724" rx="22.5" ry="22.5"/>
+      <ellipse cx="710" cy="724" rx="22.5" ry="22.5"/>
+    </g>
+    <g id="nose-and-smile" fill="#170E10">
+      <path stroke-width="4" d="M 601,768 Q601,761 609,761 L645,761 Q655,762 654,769 Q652,776 633,793 Q627,799 621,793 Z"/>
+      <path fill="none" d="M627,792 C627,810 619,824 602,829 C590,833 579,827 571,817 M627,792 C627,810 635,824 652,829 C664,833 675,827 683,817"/>
+    </g>
+    <g id="whiskers" fill="none">
+      <path d="M396,769 Q436,765 473,772 M409,817 Q446,805 485,802 M780,772 Q817,765 855,769 M769,802 Q807,805 842,817"/>
+    </g>
+  </g>
+
+</svg>
+
+<text x="160" y="90" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="17" letter-spacing="4.5" fill="#F5C542">OPEN KITTY</text>
+<text x="160" y="116" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="500" font-size="17" fill="#CFC1DC">github.com/open-kitty/open-packs</text>
+<text x="88" y="250" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="100" letter-spacing="1" fill="url(#c-title)">Open Packs</text>
+<path d="M 92,290 H 330 M 358,290 H 596" stroke="#E8B756" stroke-opacity=".75" stroke-width="1.5"/>
+<path d="M 344,284 L 350,290 L 344,296 L 338,290 Z" fill="#F5C542"/>
+<text x="92" y="346" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="500" font-size="34" fill="#F8F3E6">Open, free Charter Packs.</text>
+<text font-family="Merriweather, Georgia, serif" font-size="21" fill="#CFC1DC">
+  <tspan x="92" y="398">Directives, tactics, styleguides and</tspan>
+  <tspan x="92" y="432">agent profiles: reusable ways of working,</tspan>
+  <tspan x="92" y="466">authored, validated and published.</tspan>
+</text>
+<rect x="92" y="528" width="130.8" height="34" rx="17" fill="none" stroke="#E8B756" stroke-opacity=".8" stroke-width="1.4"/>
+      <text x="157.4" y="550" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="14" letter-spacing="2" fill="#F5C542">KNOWLEDGE</text><rect x="234.8" y="528" width="86" height="34" rx="17" fill="none" stroke="#E8B756" stroke-opacity=".8" stroke-width="1.4"/>
+      <text x="277.8" y="550" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="14" letter-spacing="2" fill="#F5C542">PACKS</text><rect x="332.8" y="528" width="119.6" height="34" rx="17" fill="none" stroke="#E8B756" stroke-opacity=".8" stroke-width="1.4"/>
+      <text x="392.6" y="550" text-anchor="middle" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="600" font-size="14" letter-spacing="2" fill="#F5C542">REUSABLE</text>
+<g transform="translate(966 330)">
+  <g filter="url(#c-glow-soft)"><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 0.0,-40.0 L 53.7,-9.0 L 0.0,22.0 L -53.7,-9.0 Z" fill="#5B2470"/>
+      <path d="M -53.7,-9.0 L 0.0,22.0 L 0.0,84.0 L -53.7,53.0 Z" fill="#3A1550"/>
+      <path d="M 0.0,22.0 L 53.7,-9.0 L 53.7,53.0 L 0.0,84.0 Z" fill="#2A0F3A"/>
+      <path d="M -26.8,-24.5 L 26.8,6.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 53.7,-9.0 L 107.4,22.0 L 53.7,53.0 L 0.0,22.0 Z" fill="#5B2470"/>
+      <path d="M 0.0,22.0 L 53.7,53.0 L 53.7,115.0 L 0.0,84.0 Z" fill="#3A1550"/>
+      <path d="M 53.7,53.0 L 107.4,22.0 L 107.4,84.0 L 53.7,115.0 Z" fill="#2A0F3A"/>
+      <path d="M 26.8,6.5 L 80.5,37.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M -53.7,-9.0 L 0.0,22.0 L -53.7,53.0 L -107.4,22.0 Z" fill="#5B2470"/>
+      <path d="M -107.4,22.0 L -53.7,53.0 L -53.7,115.0 L -107.4,84.0 Z" fill="#3A1550"/>
+      <path d="M -53.7,53.0 L 0.0,22.0 L 0.0,84.0 L -53.7,115.0 Z" fill="#2A0F3A"/>
+      <path d="M -80.5,6.5 L -26.8,37.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 0.0,-102.0 L 53.7,-71.0 L 0.0,-40.0 L -53.7,-71.0 Z" fill="#5B2470"/>
+      <path d="M -53.7,-71.0 L 0.0,-40.0 L 0.0,22.0 L -53.7,-9.0 Z" fill="#3A1550"/>
+      <path d="M 0.0,-40.0 L 53.7,-71.0 L 53.7,-9.0 L 0.0,22.0 Z" fill="#2A0F3A"/>
+      <path d="M -26.8,-86.5 L 26.8,-55.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 0.0,22.0 L 53.7,53.0 L 0.0,84.0 L -53.7,53.0 Z" fill="#5B2470"/>
+      <path d="M -53.7,53.0 L 0.0,84.0 L 0.0,146.0 L -53.7,115.0 Z" fill="#3A1550"/>
+      <path d="M 0.0,84.0 L 53.7,53.0 L 53.7,115.0 L 0.0,146.0 Z" fill="#2A0F3A"/>
+      <path d="M -26.8,37.5 L 26.8,68.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 53.7,-71.0 L 107.4,-40.0 L 53.7,-9.0 L 0.0,-40.0 Z" fill="#5B2470"/>
+      <path d="M 0.0,-40.0 L 53.7,-9.0 L 53.7,53.0 L 0.0,22.0 Z" fill="#3A1550"/>
+      <path d="M 53.7,-9.0 L 107.4,-40.0 L 107.4,22.0 L 53.7,53.0 Z" fill="#2A0F3A"/>
+      <path d="M 26.8,-55.5 L 80.5,-24.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M -53.7,-71.0 L 0.0,-40.0 L -53.7,-9.0 L -107.4,-40.0 Z" fill="#5B2470"/>
+      <path d="M -107.4,-40.0 L -53.7,-9.0 L -53.7,53.0 L -107.4,22.0 Z" fill="#3A1550"/>
+      <path d="M -53.7,-9.0 L 0.0,-40.0 L 0.0,22.0 L -53.7,53.0 Z" fill="#2A0F3A"/>
+      <path d="M -80.5,-55.5 L -26.8,-24.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      
+    </g><g stroke="#E8B756" stroke-width="2" stroke-linejoin="round">
+      <path d="M 0.0,-164.0 L 53.7,-133.0 L 0.0,-102.0 L -53.7,-133.0 Z" fill="#5B2470"/>
+      <path d="M -53.7,-133.0 L 0.0,-102.0 L 0.0,-40.0 L -53.7,-71.0 Z" fill="#3A1550"/>
+      <path d="M 0.0,-102.0 L 53.7,-133.0 L 53.7,-71.0 L 0.0,-40.0 Z" fill="#2A0F3A"/>
+      <path d="M -26.8,-148.5 L 26.8,-117.5" stroke="#F5C542" stroke-width="3" opacity=".85"/>
+      <g fill="#F5C542">
+    <ellipse cx="0" cy="-127.75" rx="9.3" ry="7.5"/>
+    <ellipse cx="-11.700000000000001" cy="-135.7" rx="5.04" ry="6.3"/>
+    <ellipse cx="-4.5" cy="-143.2" rx="5.04" ry="6.3"/>
+    <ellipse cx="4.5" cy="-143.2" rx="5.04" ry="6.3"/>
+    <ellipse cx="11.700000000000001" cy="-135.7" rx="5.04" ry="6.3"/>
+  </g>
+    </g></g>
+  
+    <path d="M -40,-170 L -150,-200" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="-40" cy="-170" r="3.5" fill="#F5C542"/>
+    <text x="-158" y="-195" text-anchor="end" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">foundation</text>
+  
+    <path d="M -75,-40 L -150,-95" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="-75" cy="-40" r="3.5" fill="#F5C542"/>
+    <text x="-158" y="-90" text-anchor="end" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">writing</text>
+  
+    <path d="M -75,60 L -150,25" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="-75" cy="60" r="3.5" fill="#F5C542"/>
+    <text x="-158" y="30" text-anchor="end" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">testing</text>
+  
+    <path d="M 40,-170 L 150,-200" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="40" cy="-170" r="3.5" fill="#F5C542"/>
+    <text x="158" y="-195" text-anchor="start" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">architecture</text>
+  
+    <path d="M 75,-40 L 150,-95" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="75" cy="-40" r="3.5" fill="#F5C542"/>
+    <text x="158" y="-90" text-anchor="start" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">python</text>
+  
+    <path d="M 75,60 L 150,25" stroke="#E8B756" stroke-width="1.3" stroke-dasharray="3 4" opacity=".8"/>
+    <circle cx="75" cy="60" r="3.5" fill="#F5C542"/>
+    <text x="158" y="30" text-anchor="start" font-family="Inter, sans-serif" font-weight="600" font-size="15" fill="#F8F3E6">qa</text>
+  <text x="0" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="17" letter-spacing="1.5" fill="#F5C542">BUILT-IN → ORG → PROJECT</text></g>
+</svg>
