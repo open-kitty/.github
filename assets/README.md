@@ -15,3 +15,23 @@ The shield is the everyday mark of affiliation; the full coat of arms on the car
 Shield alt text: Gold-edged purple heraldic shield bearing a cream-coloured, bespectacled smiling cat and nineteen five-pointed gold stars.
 
 The shield is a hand-drawn vector reconstruction of the approved ceremonial crest, simplified for scalable use. The original kitty logo is part of our lineage and retained with permission.
+
+## Repository cards
+
+Social preview cards for the ecosystem repositories, one family with the organisation card and the banners: the heritage kitty (drawn from the shield's own vector paths) at work on the repository's role in a warm purple-and-gold scene, and the shield, name and tagline on the right.
+
+| Folder | Scene |
+| --- | --- |
+| `repositories/wayfinder/` | At a dusk overlook, holding a brass compass over a map with a dotted route |
+| `repositories/spec-kitty/` | At a desk in a brass observatory, with specs on a blueprint mat and little robots carrying work cards |
+| `repositories/spec-kitty-charter/` | In a library, stamping a stack of three charter scrolls beside a red wax seal |
+| `repositories/open-packs/` | In a storeroom, offering a pack tied with a gold bow, before shelves of labelled pack crates |
+| `repositories/spec-kitty-events/` | Writing numbered entries in a ledger by candlelight, under a brass wall clock |
+| `repositories/doc-kitty/` | Reading an open book by an ivy-framed window while llms.txt, rss.xml and sitemap pages fly out |
+
+Each folder holds `card.svg` (the source) and `<repository>-social-preview.png` (1280 × 640, under 1 MB, for the repository's social preview setting). To rebuild them from the repository root:
+
+```bash
+node assets/repositories/build.mjs       # renders card.svg and the PNG with Playwright Chromium
+python3 assets/repositories/compress.py  # recompresses the PNGs and checks the 1 MB limit
+```
