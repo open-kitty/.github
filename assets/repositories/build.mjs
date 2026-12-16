@@ -82,7 +82,7 @@ function desk(y, { cloth = false } = {}) {
   for (let i = 0; i < 9; i++) s += `<path d="M ${-10 + i * 160},${y + 34 + (i % 3) * 24} q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"/>`;
   if (cloth) s += `<rect x="-10" y="${y - 4}" width="1300" height="${664 - y}" fill="url(#k-velvet)"/>
     <path d="M 120,${y + 10} C 130,${y + 70} 110,${y + 130} 120,660 M 300,${y + 10} C 312,${y + 80} 296,${y + 130} 306,660 M 480,${y + 10} C 490,${y + 70} 474,${y + 130} 486,660" stroke="#2A0C33" stroke-width="5" fill="none" opacity=".45"/>
-    <path d="M -10,${y + 2} H 1290" stroke="#E9A31B" stroke-width="5"/>`;
+    <path d="M -10,${y + 2} H 640" stroke="#E9A31B" stroke-width="5"/>`;
   return s;
 }
 function book(x, y, w, h, color) {
@@ -353,8 +353,8 @@ export const CARDS = [
     scene: 'The kitty at a dusk overlook above a river valley, holding a brass compass over a map with a dotted route; a lantern and ivy.' },
   { slug: 'spec-kitty', name: 'Spec Kitty', tagline: ['Spec-driven development', 'for AI coding agents.'], motto: 'SPEC · PLAN · TASKS · REVIEW · MERGE',
     scene: 'The kitty at a desk in a brass observatory, with an armillary sphere, specs on a blueprint mat and two little robots carrying work cards.' },
-  { slug: 'spec-kitty-charter', name: 'Charter', tagline: ['Governance,', 'resolved in context.'], motto: 'BUILT-IN · ORG · PROJECT',
-    scene: 'The kitty in a library pressing a stamp onto a stack of three charter scrolls, beside a red wax seal, a quill and a desk lamp.' },
+  { slug: 'spec-kitty-charter', name: 'Charter', tagline: ['Governance for the', 'context you state.'], motto: 'FOR ACTORS, HUMAN OR AGENT',
+    scene: 'The kitty in a library pressing a stamp onto a stack of three charter scrolls (built-in, org and project), beside a red wax seal, a quill and a desk lamp.' },
   { slug: 'open-packs', name: 'Open Packs', tagline: ['Open, free', 'Charter Packs.'], motto: 'REUSABLE WAYS OF WORKING',
     scene: 'The kitty in a storeroom offering a pack tied with a gold bow, in front of shelves of labelled pack crates.' },
   { slug: 'spec-kitty-events', name: 'Events', tagline: ['The record of', 'what happened.'], motto: 'CONTRACTS · EVIDENCE · REPLAY',

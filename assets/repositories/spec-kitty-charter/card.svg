@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
 <title id="t">Charter — Open Kitty</title>
-<desc id="d">Social preview card for open-kitty/spec-kitty-charter. The kitty in a library pressing a stamp onto a stack of three charter scrolls, beside a red wax seal, a quill and a desk lamp. On the right, the Open Kitty shield above the name Charter and the line “Governance, resolved in context.”.</desc>
+<desc id="d">Social preview card for open-kitty/spec-kitty-charter. The kitty in a library pressing a stamp onto a stack of three charter scrolls (built-in, org and project), beside a red wax seal, a quill and a desk lamp. On the right, the Open Kitty shield above the name Charter and the line “Governance for the context you state.”.</desc>
 <defs>
   <linearGradient id="k-dusk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2A1240"></stop><stop offset=".42" stop-color="#6A2F73"></stop><stop offset=".62" stop-color="#C9707A"></stop><stop offset=".74" stop-color="#F2B36E"></stop></linearGradient>
   <linearGradient id="k-night" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#140A28"></stop><stop offset=".6" stop-color="#2E1A50"></stop><stop offset="1" stop-color="#3A2060"></stop></linearGradient>
@@ -109,7 +109,7 @@
     <path d="M -10,452 H 1290" stroke="#B9824A" stroke-width="4" opacity=".8"></path>
     <path d="M -10,466 H 1290" stroke="#2A140B" stroke-width="3" opacity=".5"></path><path d="M -10,486 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 150,510 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 310,534 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 470,486 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 630,510 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 790,534 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 950,486 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 1110,510 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><path d="M 1270,534 q 60,-8 120,0" stroke="#3A1E10" stroke-width="2" fill="none" opacity=".45"></path><rect x="-10" y="448" width="1300" height="212" fill="url(#k-velvet)"></rect>
     <path d="M 120,462 C 130,522 110,582 120,660 M 300,462 C 312,532 296,582 306,660 M 480,462 C 490,522 474,582 486,660" stroke="#2A0C33" stroke-width="5" fill="none" opacity=".45"></path>
-    <path d="M -10,454 H 1290" stroke="#E9A31B" stroke-width="5"></path>
+    <path d="M -10,454 H 640" stroke="#E9A31B" stroke-width="5"></path>
     <g transform="rotate(-3 330 555)">
       <path d="M 170,500 H 470 V 610 H 170 Z" fill="#E6D3A4" stroke="#2A1610" stroke-width="4" transform="translate(28 -26)"></path>
       <path d="M 170,500 H 470 V 610 H 170 Z" fill="#EEDDB2" stroke="#2A1610" stroke-width="4" transform="translate(14 -13)"></path>
@@ -250,9 +250,9 @@
   <path d="M 760,300 H 913 M 957,300 H 1110" stroke="#E8B756" stroke-opacity=".75" stroke-width="1.5"></path>
   <path d="M 935,294 L 941,300 L 935,306 L 929,300 Z" fill="#F5C542"></path>
   <text font-family="Merriweather, Georgia, serif" font-size="31" fill="#F8F3E6">
-    <tspan x="935" y="354">Governance,</tspan><tspan x="935" y="396">resolved in context.</tspan>
+    <tspan x="935" y="354">Governance for the</tspan><tspan x="935" y="396">context you state.</tspan>
   </text>
-  <text x="935" y="462" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="17" letter-spacing="1.6" fill="#F5C542">BUILT-IN · ORG · PROJECT</text>
+  <text x="935" y="462" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="17" letter-spacing="1.6" fill="#F5C542">FOR ACTORS, HUMAN OR AGENT</text>
   <text x="935" y="548" font-family="Inter, 'DejaVu Sans', sans-serif" font-weight="500" font-size="18" fill="#D6C8E0">github.com/open-kitty/spec-kitty-charter</text>
 </g>
 </svg>
