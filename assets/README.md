@@ -22,14 +22,14 @@ Social preview cards for the ecosystem repositories, one family with the organis
 
 | Folder | Scene |
 | --- | --- |
-| `repositories/wayfinder/` | At a dusk overlook, holding a brass compass over a map with a dotted route |
+| `repositories/wayfinder/` | The Wayfinder banner (`assets/wayfinder-banner.png` in open-kitty/wayfinder), letterboxed to 1280 × 640; a finished image, not built by the script |
 | `repositories/spec-kitty/` | At a desk in a brass observatory, with specs on a blueprint mat and little robots carrying work cards |
 | `repositories/spec-kitty-charter/` | In a library, stamping a stack of three charter scrolls beside a red wax seal |
 | `repositories/open-packs/` | In a storeroom, offering a pack tied with a gold bow, before shelves of labelled pack crates |
 | `repositories/spec-kitty-events/` | Writing numbered entries in a ledger by candlelight, under a brass wall clock |
 | `repositories/doc-kitty/` | Reading an open book by an ivy-framed window while llms.txt, rss.xml and sitemap pages fly out |
 
-Each folder holds `card.svg` (the source) and `<repository>-social-preview.png` (1280 × 640, under 1 MB, for the repository's social preview setting). To rebuild them from the repository root:
+Each other folder holds `card.svg` (the source) and `<repository>-social-preview.png` (1280 × 640, under 1 MB, for the repository's social preview setting). To rebuild them from the repository root:
 
 ```bash
 node assets/repositories/build.mjs       # renders card.svg and the PNG with Playwright Chromium

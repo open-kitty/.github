@@ -1,7 +1,7 @@
 // Builds the social preview cards for the Open Kitty repositories.
 //
 //   node assets/repositories/build.mjs            # every repository
-//   node assets/repositories/build.mjs wayfinder  # one repository
+//   node assets/repositories/build.mjs open-packs # one repository
 //   python3 assets/repositories/compress.py       # then quantise the PNGs to well under 1 MB
 //
 // Run from the repository root. It needs Node 18+, the `playwright` package with Chromium,
@@ -12,6 +12,8 @@
 // left; the shield, the name, the rule and the tagline on the right, as on the organisation
 // card. Cards are 1280 × 640; essential content stays at least 60 px inside the edges.
 // The script writes card.svg (the source, with the title size it settled on) and the PNG.
+// Wayfinder's card is its own repository banner (open-kitty/wayfinder, assets/wayfinder-banner.png),
+// letterboxed to 1280 × 640 and kept as a finished image in wayfinder/; it is not built here.
 
 import { readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -173,38 +175,6 @@ function armillary(x, y) {
 // ---------- the six scenes (left part of the card; the right part is shaded for the text) ----------
 
 const SCENES = {
-  wayfinder() {
-    const ridge = (base, amp, col, seed) => { const q = rnd(seed); let d = `M -10,${base}`; for (let x = 0; x <= 1300; x += 70) d += ` L ${x},${(base - amp * (0.4 + q() * 0.6)).toFixed(1)}`; return `<path d="${d} L 1300,640 L -10,640 Z" fill="${col}"/>`; };
-    return `
-    <rect width="1280" height="640" fill="url(#k-dusk)"/>
-    ${glow(560, 380, 360, 0.9)}
-    ${stars(40, 4, [0, 0, 1280, 200])}
-    <g opacity=".5" fill="#F4C9D6"><ellipse cx="300" cy="150" rx="120" ry="14"/><ellipse cx="760" cy="110" rx="160" ry="12"/><ellipse cx="560" cy="210" rx="90" ry="10"/></g>
-    ${ridge(360, 120, '#6E4A8E', 5)}${ridge(400, 90, '#563874', 7)}${ridge(440, 70, '#3F2758', 9)}
-    <path d="M 470,455 C 520,452 560,458 600,454" stroke="#D8B6E0" stroke-width="5" opacity=".6" fill="none"/>
-    <path d="M -10,470 C 200,440 420,470 700,450 L 700,640 L -10,640 Z" fill="#2C1A3E"/>
-    ${desk(500, { cloth: true })}
-    ${ivy(60, -10, 1, 10, 21)}${ivy(170, -20, 1, 8, 5)}
-    ${glow(92, 380, 120, 0.9)}
-    <g stroke="${INK}" stroke-width="4" stroke-linejoin="round">
-      <path d="M 70,300 h 44 l -6,-18 h -32 Z" fill="url(#k-brass)"/>
-      <rect x="66" y="318" width="52" height="96" rx="8" fill="#FFE9A8"/>
-      <path d="M 92,318 v 96" stroke="#B87A18" stroke-width="6"/>
-      <rect x="60" y="300" width="64" height="20" rx="6" fill="url(#k-brass)"/>
-      <rect x="58" y="412" width="68" height="20" rx="6" fill="url(#k-brass)"/>
-      <path d="M 78,282 q 14,-30 28,0" fill="none" stroke="#B87A18" stroke-width="6"/>
-    </g>
-    <g transform="rotate(-4 400 560)"><path d="M 250,530 L 560,520 L 572,612 L 236,618 Z" fill="#F1E2B8" stroke="${INK}" stroke-width="4"/>
-      <path d="M 280,590 C 330,560 360,600 410,570 S 490,560 530,545" fill="none" stroke="#B0402E" stroke-width="4" stroke-dasharray="9 8"/>
-      <path d="M 522,536 l 14,14 m 0,-14 l -14,14" stroke="#B0402E" stroke-width="5" stroke-linecap="round"/>
-      <path d="M 300,545 q 20,-10 40,0 M 450,600 q 20,-8 40,0" stroke="#A98A5A" stroke-width="3" fill="none"/></g>
-    ${kitty({ x: 330, y: 250, s: 0.5, desk: 500, paws: [[296, 530]],
-      hold: `<g transform="translate(850 1120)"><circle r="120" fill="url(#k-brass)" stroke="${INK}" stroke-width="12"/><circle r="92" fill="#F7EBD0" stroke="${INK}" stroke-width="6"/>
-        <path d="M 0,-80 L 18,0 L 0,80 L -18,0 Z" fill="#7A2440" stroke="${INK}" stroke-width="5"/><path d="M 0,-80 L 18,0 L -18,0 Z" fill="#D9503A"/>
-        <circle r="12" fill="url(#k-brass)" stroke="${INK}" stroke-width="5"/><circle cy="-134" r="16" fill="url(#k-brass)" stroke="${INK}" stroke-width="8"/></g>
-        ${pawU(760, 1180)}` })}`;
-  },
-
   'spec-kitty'() {
     let arches = '';
     for (const [x0, x1] of [[-60, 280], [300, 640], [660, 1000], [1020, 1360]])
@@ -349,8 +319,6 @@ const SCENES = {
 // ---------- the six repositories ----------
 
 export const CARDS = [
-  { slug: 'wayfinder', name: 'Wayfinder', tagline: ['A compass for', 'architectural evolution.'], motto: 'DIRECTION, NOT CONTROL',
-    scene: 'The kitty at a dusk overlook above a river valley, holding a brass compass over a map with a dotted route; a lantern and ivy.' },
   { slug: 'spec-kitty', name: 'Spec Kitty', tagline: ['Spec-driven development', 'for AI coding agents.'], motto: 'SPEC · PLAN · TASKS · REVIEW · MERGE',
     scene: 'The kitty at a desk in a brass observatory, with an armillary sphere, specs on a blueprint mat and two little robots carrying work cards.' },
   { slug: 'spec-kitty-charter', name: 'Charter', tagline: ['Governance for the', 'context you state.'], motto: 'FOR ACTORS, HUMAN OR AGENT',
