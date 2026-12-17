@@ -35,3 +35,18 @@ Each other folder holds `card.svg` (the source) and `<repository>-social-preview
 node assets/repositories/build.mjs       # renders card.svg and the PNG with Playwright Chromium
 python3 assets/repositories/compress.py  # recompresses the PNGs and checks the 1 MB limit
 ```
+
+## Repository README banners
+
+One banner per ecosystem repository, for the top of its README: 1600 × 400 (4:1), lossless PNG, each under 1 MB. They are adapted from the approved Purple Paws repository social previews. The illustrations are reframed, not stretched or regenerated, and the title, shield and tagline are recomposed for a shallow header. Wayfinder keeps its compass art and affiliation overlay.
+
+| File | Title and tagline |
+| --- | --- |
+| `repositories/spec-kitty/spec-kitty-readme-banner.png` | Spec Kitty. From intent to implementation. |
+| `repositories/spec-kitty-charter/spec-kitty-charter-readme-banner.png` | Charter. Shared principles. Contextual guidance. |
+| `repositories/open-packs/open-packs-readme-banner.png` | Open Packs. Reusable knowledge. Shared craftsmanship. |
+| `repositories/spec-kitty-events/spec-kitty-events-readme-banner.png` | Events. A trustworthy record of what happened. |
+| `repositories/doc-kitty/doc-kitty-readme-banner.png` | Doc Kitty. Make knowledge discoverable. |
+| `repositories/wayfinder/wayfinder-readme-banner.png` | Wayfinder. A compass for architectural evolution. |
+
+Each repository keeps its own copy (`.github/assets/readme-banner.png`; in spec-kitty `docs/assets/readme-banner.png`, as that repository ignores `.github/`) and shows it at the top of its README. The copies here are the reference set. The editable SVG masters embed the full-resolution artwork, about 3 MB each, and are not kept in this repository.
