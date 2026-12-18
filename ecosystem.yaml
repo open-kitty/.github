@@ -1,0 +1,60 @@
+# The Open Kitty ecosystem catalogue: one entry per repository shown on the
+# organisation site's ecosystem page (https://open-kitty.github.io/ecosystem/).
+#
+# Fields: id (kebab-case, unique), name, description (up to 300 characters),
+# image (a path inside open-kitty/.github), image_alt, github, docs (optional).
+version: 1
+repositories:
+  - id: spec-kitty
+    name: Spec Kitty
+    description: >-
+      Operational coordination, agent interaction and convenient product
+      composition: spec-driven development with AI coding agents, where Open
+      Kitty began.
+    image: assets/repositories/spec-kitty/spec-kitty-social-preview.png
+    image_alt: The Open Kitty cat at a desk in a brass observatory, with specs on a blueprint mat and little robots carrying work cards.
+    github: https://github.com/open-kitty/spec-kitty
+    docs: https://open-kitty.github.io/spec-kitty/
+  - id: wayfinder
+    name: Wayfinder
+    description: >-
+      Architectural knowledge, design direction and shared understanding: the
+      ecosystem's compass, and home of Objective & Collaboration-Driven
+      Development (OCDD).
+    image: assets/repositories/wayfinder/wayfinder-social-preview.png
+    image_alt: The Wayfinder banner, a brass compass rose with cat ears and a paw at its centre, beside the title Wayfinder, a compass for architectural evolution, and a diagram of stacked layers over a purple planet.
+    github: https://github.com/open-kitty/wayfinder
+    docs: https://open-kitty.github.io/wayfinder/
+  - id: spec-kitty-charter
+    name: Charter
+    description: >-
+      Establish and resolve applicable knowledge and governance in context.
+    image: assets/repositories/spec-kitty-charter/spec-kitty-charter-social-preview.png
+    image_alt: The Open Kitty cat in a library, stamping a stack of three charter scrolls beside a red wax seal.
+    github: https://github.com/open-kitty/spec-kitty-charter
+    docs: https://open-kitty.github.io/spec-kitty-charter/
+  - id: open-packs
+    name: Open Packs
+    description: >-
+      Independently published knowledge and reusable ways of working.
+    image: assets/repositories/open-packs/open-packs-social-preview.png
+    image_alt: The Open Kitty cat in a storeroom, offering a pack tied with a gold bow, before shelves of labelled pack crates.
+    github: https://github.com/open-kitty/open-packs
+    docs: https://open-kitty.github.io/open-packs/
+  - id: spec-kitty-events
+    name: Events
+    description: >-
+      Shared event contracts and historical evidence of what happened.
+    image: assets/repositories/spec-kitty-events/spec-kitty-events-social-preview.png
+    image_alt: The Open Kitty cat writing numbered entries in a ledger by candlelight, under a brass wall clock.
+    github: https://github.com/open-kitty/spec-kitty-events
+    docs: https://open-kitty.github.io/spec-kitty-events/
+  - id: doc-kitty
+    name: Doc Kitty
+    description: >-
+      Knowledge representation, publishing and machine-readable delivery: the
+      documentation toolkit this site is built with.
+    image: assets/repositories/doc-kitty/doc-kitty-social-preview.png
+    image_alt: The Open Kitty cat reading an open book by an ivy-framed window while llms.txt, rss.xml and sitemap pages fly out.
+    github: https://github.com/open-kitty/doc-kitty
+    docs: https://open-kitty.github.io/doc-kitty/
