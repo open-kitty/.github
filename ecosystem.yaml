@@ -12,7 +12,7 @@ repositories:
       composition: spec-driven development with AI coding agents, where Open
       Kitty began.
     image: assets/repositories/spec-kitty/spec-kitty-social-preview.png
-    image_alt: The Open Kitty cat at a desk in a brass observatory, with specs on a blueprint mat and little robots carrying work cards.
+    image_alt: "Three bespectacled cats in bow ties build a brass robotic arm from a blueprint in a lamplit workshop, beside the Open Kitty shield and the title Spec Kitty, from intent to implementation."
     github: https://github.com/open-kitty/spec-kitty
     docs: https://open-kitty.github.io/spec-kitty/
   - id: wayfinder
@@ -22,7 +22,7 @@ repositories:
       ecosystem's compass, and home of Objective & Collaboration-Driven
       Development (OCDD).
     image: assets/repositories/wayfinder/wayfinder-social-preview.png
-    image_alt: The Wayfinder banner, a brass compass rose with cat ears and a paw at its centre, beside the title Wayfinder, a compass for architectural evolution, and a diagram of stacked layers over a purple planet.
+    image_alt: "The Wayfinder banner: a brass compass rose with cat ears and a paw at its centre, the Open Kitty shield and the title Wayfinder, a compass for architectural evolution, and a diagram of stacked layers over a purple planet."
     github: https://github.com/open-kitty/wayfinder
     docs: https://open-kitty.github.io/wayfinder/
   - id: spec-kitty-charter
@@ -30,7 +30,7 @@ repositories:
     description: >-
       Establish and resolve applicable knowledge and governance in context.
     image: assets/repositories/spec-kitty-charter/spec-kitty-charter-social-preview.png
-    image_alt: The Open Kitty cat in a library, stamping a stack of three charter scrolls beside a red wax seal.
+    image_alt: "Four bespectacled cats in bow ties talk around a round table with an open book, papers and a compass, beside the Open Kitty shield and the title Charter, shared principles, contextual guidance."
     github: https://github.com/open-kitty/spec-kitty-charter
     docs: https://open-kitty.github.io/spec-kitty-charter/
   - id: open-packs
@@ -38,7 +38,7 @@ repositories:
     description: >-
       Independently published knowledge and reusable ways of working.
     image: assets/repositories/open-packs/open-packs-social-preview.png
-    image_alt: The Open Kitty cat in a storeroom, offering a pack tied with a gold bow, before shelves of labelled pack crates.
+    image_alt: "Bespectacled cats in a storeroom of drawers and shelves, one holding out an open case of books and tools to the others, beside the Open Kitty shield and the title Open Packs, reusable knowledge, shared craftsmanship."
     github: https://github.com/open-kitty/open-packs
     docs: https://open-kitty.github.io/open-packs/
   - id: spec-kitty-events
@@ -46,7 +46,7 @@ repositories:
     description: >-
       Shared event contracts and historical evidence of what happened.
     image: assets/repositories/spec-kitty-events/spec-kitty-events-social-preview.png
-    image_alt: The Open Kitty cat writing numbered entries in a ledger by candlelight, under a brass wall clock.
+    image_alt: "Two bespectacled cats in an observatory: one studies a ledger of ticked entries with a magnifying glass, the other feeds punched tape through a brass recording machine, beside the Open Kitty shield and the title Events, a trustworthy record of what happened."
     github: https://github.com/open-kitty/spec-kitty-events
     docs: https://open-kitty.github.io/spec-kitty-events/
   - id: doc-kitty
@@ -55,6 +55,6 @@ repositories:
       Knowledge representation, publishing and machine-readable delivery: the
       documentation toolkit this site is built with.
     image: assets/repositories/doc-kitty/doc-kitty-social-preview.png
-    image_alt: The Open Kitty cat reading an open book by an ivy-framed window while llms.txt, rss.xml and sitemap pages fly out.
+    image_alt: "Three bespectacled cats in a tall library: one on a ladder holds up an illuminated book, one leans over a balcony, one draws a map, beside the Open Kitty shield and the title Doc Kitty, make knowledge discoverable."
     github: https://github.com/open-kitty/doc-kitty
     docs: https://open-kitty.github.io/doc-kitty/
