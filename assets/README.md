@@ -18,23 +18,18 @@ The shield is a hand-drawn vector reconstruction of the approved ceremonial cres
 
 ## Repository cards
 
-Social preview cards for the ecosystem repositories, one family with the organisation card and the banners: the heritage kitty (drawn from the shield's own vector paths) at work on the repository's role in a warm purple-and-gold scene, and the shield, name and tagline on the right.
+The Purple Paws social preview cards for the ecosystem repositories: 1280 × 640 PNG, each under 1 MB, used as each repository's social preview and as its image on the organisation site's ecosystem page (`ecosystem.yaml`). Each shows the Open Kitty cats at work on the repository's role, with the shield, name and tagline.
 
-| Folder | Scene |
+| File | Title and tagline |
 | --- | --- |
-| `repositories/wayfinder/` | The Wayfinder banner (`assets/wayfinder-banner.png` in open-kitty/wayfinder), letterboxed to 1280 × 640; a finished image, not built by the script |
-| `repositories/spec-kitty/` | At a desk in a brass observatory, with specs on a blueprint mat and little robots carrying work cards |
-| `repositories/spec-kitty-charter/` | In a library, stamping a stack of three charter scrolls beside a red wax seal |
-| `repositories/open-packs/` | In a storeroom, offering a pack tied with a gold bow, before shelves of labelled pack crates |
-| `repositories/spec-kitty-events/` | Writing numbered entries in a ledger by candlelight, under a brass wall clock |
-| `repositories/doc-kitty/` | Reading an open book by an ivy-framed window while llms.txt, rss.xml and sitemap pages fly out |
+| `repositories/spec-kitty/spec-kitty-social-preview.png` | Spec Kitty. From intent to implementation. |
+| `repositories/spec-kitty-charter/spec-kitty-charter-social-preview.png` | Charter. Shared principles. Contextual guidance. |
+| `repositories/open-packs/open-packs-social-preview.png` | Open Packs. Reusable knowledge. Shared craftsmanship. |
+| `repositories/spec-kitty-events/spec-kitty-events-social-preview.png` | Events. A trustworthy record of what happened. |
+| `repositories/doc-kitty/doc-kitty-social-preview.png` | Doc Kitty. Make knowledge discoverable. |
+| `repositories/wayfinder/wayfinder-social-preview.png` | Wayfinder. A compass for architectural evolution. |
 
-Each other folder holds `card.svg` (the source) and `<repository>-social-preview.png` (1280 × 640, under 1 MB, for the repository's social preview setting). To rebuild them from the repository root:
-
-```bash
-node assets/repositories/build.mjs       # renders card.svg and the PNG with Playwright Chromium
-python3 assets/repositories/compress.py  # recompresses the PNGs and checks the 1 MB limit
-```
+The cards are finished images, not generated in this repository. The earlier heritage-kitty family, with its `card.svg` sources and the `build.mjs` and `compress.py` scripts, has been retired.
 
 ## Repository README banners
 
