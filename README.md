@@ -81,6 +81,8 @@ Read [our history and lineage](foundation/HISTORY.md) for the account of where w
 
 ## Join in
 
+<img src="assets/repositories/open-kitty.github.io/open-kitty.github.io-readme-banner.webp" alt="A group of cats warmly welcome a newcomer to an illuminated guildhall workshop, with the title Open Kitty and the Open Kitty shield." width="100%" loading="lazy">
+
 You need not share every opinion, use every tool or be an AI enthusiast to contribute. Bring a useful idea, a question, a bug report, a well-tested change, a better explanation or a different perspective.
 
 If something we make helps you work better, that is a good outcome even if you never adopt anything else from Open Kitty.

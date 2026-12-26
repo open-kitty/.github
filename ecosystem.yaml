@@ -2,7 +2,11 @@
 # organisation site's ecosystem page (https://open-kitty.github.io/ecosystem/).
 #
 # Fields: id (kebab-case, unique), name, description (up to 300 characters),
-# image (a path inside open-kitty/.github), image_alt, github, docs (optional).
+# image (a path inside open-kitty/.github), image_alt, github, docs (optional),
+# status (optional). Leave status out for the principal repositories. Set it to
+# `incubating` for a repository under active development that is not yet stable,
+# or `preserved-research` for one kept for what it teaches, which is not
+# adopted, maintained or supported. The site shows those in their own sections.
 version: 1
 repositories:
   - id: spec-kitty
@@ -58,3 +62,42 @@ repositories:
     image_alt: "Three bespectacled cats in a tall library: one on a ladder holds up an illuminated book, one leans over a balcony, one draws a map, beside the Open Kitty shield and the title Doc Kitty, make knowledge discoverable."
     github: https://github.com/open-kitty/doc-kitty
     docs: https://open-kitty.github.io/doc-kitty/
+  - id: open-kitty-design
+    name: Open Kitty Design
+    status: incubating
+    description: >-
+      Open Kitty's visual identity: design tokens, openly licensed typefaces,
+      the shield and a Doc Kitty theme overlay. Doc Kitty does not depend on it.
+      Its first version is not yet published.
+    image: assets/repositories/open-kitty-design/open-kitty-design-social-preview.png
+    image_alt: "Two cat artisans select purple and gold colour swatches and work at a brass printing press, with the title Open Kitty Design and the Open Kitty shield."
+    github: https://github.com/open-kitty/open-kitty-design
+  - id: pack-composer
+    name: Pack Composer
+    status: incubating
+    description: >-
+      A human interface for administering Charter: it presents what Charter
+      answers and submits what a person intends, and keeps no governance of its
+      own. Expect breaking changes.
+    image: assets/repositories/pack-composer/pack-composer-social-preview.png
+    image_alt: "Two bespectacled cats inspect an illuminated assembly of modular knowledge tiles in a lamplit workshop, with the title Pack Composer and the Open Kitty shield."
+    github: https://github.com/open-kitty/pack-composer
+  - id: gapdb
+    name: GapDB
+    status: preserved-research
+    description: >-
+      Lessons on durable coordination: acknowledgements, leases, conditional
+      updates and recovery, kept as research. It is not adopted or maintained,
+      and has no consumer.
+    image: assets/repositories/gapdb/gapdb-social-preview.png
+    image_alt: "A bespectacled cat examines a brass record-stamping machine in a warm archive, with the title GapDB and the Open Kitty shield."
+    github: https://github.com/open-kitty/gapdb
+  - id: model-atlas
+    name: Model Atlas
+    status: preserved-research
+    description: >-
+      Observed model-capability facts and their provenance, kept as research.
+      Its selector is not adopted; it is not maintained and has no consumer.
+    image: assets/repositories/model-atlas/model-atlas-social-preview.png
+    image_alt: "Two bespectacled cats map constellations and evidence cards in a celestial observatory, with the title Model Atlas and the Open Kitty shield."
+    github: https://github.com/open-kitty/model-atlas

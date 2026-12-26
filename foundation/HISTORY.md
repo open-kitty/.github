@@ -22,7 +22,7 @@ This is an evolving account of experience, not a claim that all earlier decision
 
 ## The move to Open Kitty
 
-In December 2026, the original company's infrastructure was becoming unavailable. With authorisation from the former company's leadership, the project repositories were transferred to the independent [Open Kitty organisation](https://github.com/open-kitty). The original kitty logo remains part of our lineage and is retained with permission.
+In December 2026, the original company's infrastructure was becoming unavailable. With authorisation from the former company's leadership, the project repositories were transferred to the independent [Open Kitty organisation](https://github.com/open-kitty). The original kitty logo remains part of our lineage. It is used with permission of Spec Kitty, Inc.; the basis is held in restricted records.
 
 The transition gives us an opportunity to re-examine what we are building and why. We intend to preserve access to the open-source work and its history, establish independent community stewardship and pursue a non-profit purpose.
 
