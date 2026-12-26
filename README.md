@@ -56,6 +56,8 @@ These are intended responsibilities, not a claim that the transition is complete
 
 **No longer maintained.** Some repositories inherited from the former Spec Kitty organisation are not part of the maintained ecosystem: [spec-kitty-orchestrator](https://github.com/open-kitty/spec-kitty-orchestrator), [spec-kitty-mcp](https://github.com/open-kitty/spec-kitty-mcp) and [pack-doctor](https://github.com/open-kitty/pack-doctor). They receive no fixes, releases or support. We keep them for what they teach, and each one says so at the top of its README, with any successor and the credit due to the people who built it.
 
+**Preserved research.** [GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas), also inherited from the former Spec Kitty organisation, are kept as research capital. GapDB holds lessons on durable coordination: acknowledgements, leases, conditional updates and recovery. Model Atlas holds observed model-capability facts and their provenance; its selector is not adopted. Neither is adopted or maintained as a product, and neither has a consumer. Each says so at the top of its README, with the credit due to the people who built it.
+
 ## How we want to work
 
 - **Human in charge.** Technology supports human intent and judgement; it does not displace accountability.
