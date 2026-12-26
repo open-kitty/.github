@@ -52,6 +52,10 @@ These are intended responsibilities, not a claim that the transition is complete
 > Be explicit about expectations.  
 > Be flexible about execution.
 
+**Incubating.** [Pack Composer](https://github.com/open-kitty/pack-composer) is a human interface for administering [Charter](https://github.com/open-kitty/spec-kitty-charter): it presents what Charter answers and submits what a person intends, and keeps no governance of its own. It is under active development; expect breaking changes. [Open Kitty Design](https://github.com/open-kitty/open-kitty-design) holds Open Kitty's visual identity: design tokens, openly licensed typefaces, the shield and a Doc Kitty theme overlay. Doc Kitty does not depend on it. It is also incubating, and its first version is not yet published.
+
+**No longer maintained.** Some repositories inherited from the former Spec Kitty organisation are not part of the maintained ecosystem: [spec-kitty-orchestrator](https://github.com/open-kitty/spec-kitty-orchestrator), [spec-kitty-mcp](https://github.com/open-kitty/spec-kitty-mcp) and [pack-doctor](https://github.com/open-kitty/pack-doctor). They receive no fixes, releases or support. We keep them for what they teach, and each one says so at the top of its README, with any successor and the credit due to the people who built it.
+
 ## How we want to work
 
 - **Human in charge.** Technology supports human intent and judgement; it does not displace accountability.
