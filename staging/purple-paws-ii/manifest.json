@@ -1,0 +1,96 @@
+{
+  "operation": "Purple Paws II",
+  "status": "Approval candidate; not published",
+  "assets": [
+    {
+      "repository": "gapdb",
+      "path": "assets/repositories/gapdb/gapdb-readme-banner.png",
+      "width": 1600,
+      "height": 400,
+      "bytes": 656620,
+      "sha256": "8abc60da8284e48ae53781c8658bdca5b4327c948957b677d5e262d892cc8bbb",
+      "alt": "A bespectacled cat examines a brass record-stamping machine in a warm archive, with the title GapDB and the Open Kitty shield."
+    },
+    {
+      "repository": "gapdb",
+      "path": "assets/repositories/gapdb/gapdb-social-preview.png",
+      "width": 1280,
+      "height": 640,
+      "bytes": 676056,
+      "sha256": "6300e4f50d0668cc24f91fd87b1e3768c6ebf583f33f317a25b2810d2e8e09df",
+      "alt": "A bespectacled cat examines a brass record-stamping machine in a warm archive, with the title GapDB and the Open Kitty shield."
+    },
+    {
+      "repository": "model-atlas",
+      "path": "assets/repositories/model-atlas/model-atlas-readme-banner.png",
+      "width": 1600,
+      "height": 400,
+      "bytes": 728648,
+      "sha256": "6f8f193361268e253766b2ef449e5bade687409ac5c07f56070827332b4d5a2b",
+      "alt": "Two bespectacled cats map constellations and evidence cards in a celestial observatory, with the title Model Atlas and the Open Kitty shield."
+    },
+    {
+      "repository": "model-atlas",
+      "path": "assets/repositories/model-atlas/model-atlas-social-preview.png",
+      "width": 1280,
+      "height": 640,
+      "bytes": 764271,
+      "sha256": "238130151304508534cfc566f3bb18325bc5d51c8624e64824c9a7b8e55f105a",
+      "alt": "Two bespectacled cats map constellations and evidence cards in a celestial observatory, with the title Model Atlas and the Open Kitty shield."
+    },
+    {
+      "repository": "open-kitty-design",
+      "path": "assets/repositories/open-kitty-design/open-kitty-design-readme-banner.png",
+      "width": 1600,
+      "height": 400,
+      "bytes": 921277,
+      "sha256": "6aac2733ba60b21fba68eab2d530389926e662cc57ad8b0b8ef8743b5139de11",
+      "alt": "Two cat artisans select purple and gold colour swatches and work at a brass printing press, with the title Open Kitty Design and the Open Kitty shield."
+    },
+    {
+      "repository": "open-kitty-design",
+      "path": "assets/repositories/open-kitty-design/open-kitty-design-social-preview.png",
+      "width": 1280,
+      "height": 640,
+      "bytes": 814819,
+      "sha256": "43a3a5dd872f78a156ada03d1a3aae79bf816c08343a527ec867a88551a16d99",
+      "alt": "Two cat artisans select purple and gold colour swatches and work at a brass printing press, with the title Open Kitty Design and the Open Kitty shield."
+    },
+    {
+      "repository": "open-kitty.github.io",
+      "path": "assets/repositories/open-kitty.github.io/open-kitty.github.io-readme-banner.png",
+      "width": 1600,
+      "height": 400,
+      "bytes": 801436,
+      "sha256": "d16fe2dea172cc6b02728b6d91f27b82e177ba7e576f08c29c617b00ad49177d",
+      "alt": "A group of cats warmly welcome a newcomer to an illuminated guildhall workshop, with the title Open Kitty and the Open Kitty shield."
+    },
+    {
+      "repository": "open-kitty.github.io",
+      "path": "assets/repositories/open-kitty.github.io/open-kitty.github.io-social-preview.png",
+      "width": 1280,
+      "height": 640,
+      "bytes": 951137,
+      "sha256": "24ca7e99ae0439b851a1ed58da0dbbde3d43626cdfb3001ef596e835cc179782",
+      "alt": "A group of cats warmly welcome a newcomer to an illuminated guildhall workshop, with the title Open Kitty and the Open Kitty shield."
+    },
+    {
+      "repository": "pack-composer",
+      "path": "assets/repositories/pack-composer/pack-composer-readme-banner.png",
+      "width": 1600,
+      "height": 400,
+      "bytes": 733560,
+      "sha256": "795549c84d396f359a9a1409fe5104aad5d56be6458d055b717b56e87e4dfddc",
+      "alt": "Two bespectacled cats inspect an illuminated assembly of modular knowledge tiles in a lamplit workshop, with the title Pack Composer and the Open Kitty shield."
+    },
+    {
+      "repository": "pack-composer",
+      "path": "assets/repositories/pack-composer/pack-composer-social-preview.png",
+      "width": 1280,
+      "height": 640,
+      "bytes": 710070,
+      "sha256": "ae0bc0e2ab548191d0eca691de9143a0a14abb6b78de1ff2828b5cd37b3bf013",
+      "alt": "Two bespectacled cats inspect an illuminated assembly of modular knowledge tiles in a lamplit workshop, with the title Pack Composer and the Open Kitty shield."
+    }
+  ]
+}
