@@ -6,7 +6,7 @@ Open Kitty is a community of people who make things together. We want taking par
 
 We are dedicated to providing a harassment-free experience for everyone, regardless of gender, gender identity and expression, age, sexual orientation, disability, physical appearance, body size, race, ethnicity, nationality, religion (or lack thereof), level of experience, or technology choices. We do not tolerate harassment of participants in any form. Sexual language and imagery are not appropriate anywhere in our community. Anyone who breaks these rules may be warned, have their contributions hidden or removed, or be excluded from the community.
 
-Open Kitty is not a legal entity. The code is enforced by the organisation's owners (currently the Operator) and, within their repositories, by their maintainers.
+Open Kitty is not a legal entity. The code is enforced by the organisation's owners and, within their repositories, by their maintainers.
 
 ## The less short version
 
@@ -54,7 +54,7 @@ If a report concerns a maintainer, that maintainer takes no part in handling it.
 
 ### How this code evolves
 
-The Operator adopted this code as an initial code on 27 December 2026. It is revised by consent, as described in [how we govern ourselves](foundation/GOVERNANCE.md). Propose changes in the Governance category of our [community discussions](https://github.com/orgs/open-kitty/discussions).
+The organisation owner adopted this code as an initial code on 27 December 2026. It is revised by consent, as described in [how we govern ourselves](foundation/GOVERNANCE.md). Propose changes in the Governance category of our [community discussions](https://github.com/orgs/open-kitty/discussions).
 
 ## Credit
 
