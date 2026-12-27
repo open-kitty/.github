@@ -37,14 +37,14 @@ A community Code of Conduct is being established with our founding members, thro
 Three principles guide how we look after the work we share:
 
 - **Independence without historical amnesia.** We are independent of Spec Kitty, Inc., and we keep the history, the earlier copyright notices and the credit of everyone who contributed.
-- **Reciprocity without exclusion.** Improvements to the shared work flow back to everyone, and nobody is shut out because they also build something of their own.
+- **Reciprocity without exclusion.** Improvements that are shared publicly are meant to come back to the commons, and nobody is shut out because they also build something of their own.
 - **Stewardship without entitlement.** Looking after the commons gives us responsibilities towards it, not ownership of it or a claim over what others build with it.
 
 In short: make participation permissive, make improvements to the commons reciprocal, and make the boundary explicit.
 
 ### Everyone is welcome to build on it
 
-We welcome commercial participation. You may use our tools at work, build independent proprietary integrations with them, offer services around them and build businesses on the ecosystem. Community contributions are just as welcome, whether they come from individuals, volunteers or companies. You do not need our permission to do any of this, and doing it does not imply our endorsement.
+We welcome commercial participation. You may use the tools we steward at work, build independent proprietary integrations with them, offer services around them and build businesses on the ecosystem. Community contributions are just as welcome, whether they come from individuals, volunteers or companies. You do not need our permission to do any of this, within the terms of each component's licence, and doing it does not imply our endorsement.
 
 ### A community, not an organisation
 
@@ -64,7 +64,11 @@ Our licensing differs by component, according to what each is for.
 | [Doc Kitty](https://github.com/open-kitty/doc-kitty) | Transitioning from MIT to the EUPL-1.2 |
 | [Open Packs](https://github.com/open-kitty/open-packs) | MIT, unchanged |
 
-The changes to the EUPL-1.2 are under review. Until a component's change is merged, it remains under the MIT licence. Each repository's own licence file is authoritative for that repository, including those not listed here.
+The move to the EUPL-1.2 was decided by community referendum: it was discussed in circle, and no objections were raised. Each component listed as transitioning remains under the MIT licence until its licence change is merged and released. Each repository's own licence file is authoritative for that repository, including those not listed here.
+
+The licensor of the EUPL-licensed components is the Open Kitty Community and contributors: the copyright holders themselves, not a legal entity.
+
+Once a component has moved to the EUPL-1.2, contributions to it are made under the [Developer Certificate of Origin 1.1](https://developercertificate.org/): each commit carries a `Signed-off-by` line, and the component's pull request template asks contributors to confirm it.
 
 ### What stays as it was
 
@@ -72,13 +76,13 @@ Code released under the MIT licence remains available under the MIT licence. The
 
 ### Where the boundary lies
 
-Our intent is that the EUPL's reciprocity applies to modified versions of these works that are distributed or offered as a network service: if you change one of them and share it in either of those ways, you make the source code of your modified version available on the terms the EUPL sets out.
+The EUPL's obligations apply when you distribute or communicate one of these works, which includes providing online access to its essential functionalities (Article 1). If you do, with or without changes, you keep its notices and make its source code available (Article 5). A derivative work combined with code under a licence the EUPL lists as compatible may be distributed under that licence (Article 5 and the Appendix).
 
-Separate works that only interface with them are not affected. Integrations, packs and tools that call their APIs or command-line interfaces remain yours, under whatever licence you choose. Using the tools, at work or commercially, does not by itself bring your own work under the EUPL.
+We do not regard separate works that only interface with them, such as integrations, packs and tools that call their APIs or command-line interfaces, as derivative works; those remain yours, under whatever licence you choose. The EUPL leaves what counts as a derivative work to applicable copyright law (Article 1), so a pack or tool that copies or adapts their content may be one. Using the tools, at work or commercially, does not by itself bring your own work under the EUPL.
 
 This section describes our intent, not legal advice. The licence texts are what apply; if you need certainty for your situation, consult a lawyer.
 
-## Evolving this foundation
+## Evolving our governance
 
 As Open Kitty grows, we will establish explicit domains, decision authority and stewardship arrangements through the same principles. We do not present future structures as if they were already in place. The articles of any future formal organisation and its actual responsibilities will need to be established separately and consistently with applicable requirements.
 
