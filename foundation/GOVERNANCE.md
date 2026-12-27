@@ -36,7 +36,7 @@ A community Code of Conduct is being established with our founding members, thro
 
 Our public square is [GitHub Discussions for the Open Kitty organisation](https://github.com/orgs/open-kitty/discussions). Discussions are public: anyone can read them without signing in, and posting needs a GitHub account. See the [community page](https://open-kitty.github.io/community/) for the categories and how to take part.
 
-We decide by discussion and proportionate assumed consent. Propose the change in the open, give the people it affects a reasonable chance to object, address reasoned objections, then record the decision where it can be found. The bigger or harder to reverse the change, the longer and wider the invitation. Discussions are for deliberation, issues for actionable work, and pull requests for reviewable changes.
+We decide by discussion and proportionate assumed consent. Propose the change in the open, give the people it affects a reasonable chance to object, address reasoned objections, then record the decision where it can be found. The bigger or harder to reverse the change, the longer and wider the invitation. Silence after a fair invitation counts as consent: the invitation is how we actively seek objections, so once it has been fair and the reasoned objections have been addressed, no further sign of agreement is needed. Discussions are for deliberation, issues for actionable work, and pull requests for reviewable changes.
 
 ## Stewarding a shared commons
 
