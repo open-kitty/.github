@@ -62,7 +62,7 @@ Spec Kitty was developed under Spec Kitty, Inc., which released it and the relat
 
 ## How our work is licensed
 
-We want people to build businesses with Open Kitty and our tools, and we don't want the community to become somebody else's unpaid R&D department. So the core tools (Spec Kitty, Charter, Events, Doc Kitty) are moving to the EUPL-1.2 or later: anyone may use them, commercially too, but whoever distributes them or offers them as a service shares their changes. Open Packs stays MIT so that teams and companies can adapt its doctrine into their own packs, proprietary ones included, without obligation.
+We want people to build businesses with Open Kitty and our tools, and we don't want the community to become somebody else's unpaid R&D department. So the core tools (Spec Kitty, Charter, Events, Doc Kitty) are licensed under the EUPL-1.2 or later: anyone may use them, commercially too, but whoever distributes them or offers them as a service shares their changes. Open Packs stays MIT so that teams and companies can adapt its doctrine into their own packs, proprietary ones included, without obligation.
 
 | Component | Licence |
 | --- | --- |
@@ -72,7 +72,7 @@ We want people to build businesses with Open Kitty and our tools, and we don't w
 | [Doc Kitty](https://github.com/open-kitty/doc-kitty) | EUPL-1.2 or later; releases up to v0.9.1 remain available under MIT |
 | [Open Packs](https://github.com/open-kitty/open-packs) | MIT, unchanged |
 
-The move to the EUPL was decided by consent in circle: it was proposed to the community, discussed, and no objections were raised ([recorded on 27 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/context/operator-decision-2026-12-27-eupl-licensing.md)). The components are licensed "EUPL-1.2 or later", so the EUPL's own upgrade clause lets them move to a later version of the EUPL (Article 5). Each component listed as transitioning remains under the MIT licence until its licence change is merged. Each repository's own licence file is authoritative for that repository, including those not listed here.
+The move to the EUPL was decided by consent in circle: it was proposed to the community, discussed, and no objections were raised ([recorded on 27 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/context/operator-decision-2026-12-27-eupl-licensing.md)). The components are licensed "EUPL-1.2 or later", so the EUPL's own upgrade clause lets them move to a later version of the EUPL (Article 5). Each repository's own licence file is authoritative for that repository, including those not listed here.
 
 The EUPL-1.2 for these components is granted by the Open Kitty Community and contributors, that is, the people and organisations who contribute to and distribute them; Open Kitty itself is not a legal entity. Parts of the code remain copyright Spec Kitty, Inc. and others, first released under the MIT licence; we keep those notices and the MIT terms continue to apply to those parts.
 
