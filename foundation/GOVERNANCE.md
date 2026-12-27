@@ -32,6 +32,12 @@ Our [creed](CREED.md) expresses why we work together. S3 provides the principal 
 
 A community Code of Conduct is being established with our founding members, through the same S3 practices. Until it is agreed, we ask everyone to participate with respect and good faith. The responsibility to protect people will not be contingent on obtaining consent from a person whose behaviour is being addressed.
 
+## Where we deliberate
+
+Our public square is [GitHub Discussions for the Open Kitty organisation](https://github.com/orgs/open-kitty/discussions). Discussions are public: anyone can read them without signing in, and posting needs a GitHub account. See the [community page](https://open-kitty.github.io/community/) for the categories and how to take part.
+
+We decide by discussion and proportionate assumed consent. Propose the change in the open, give the people it affects a reasonable chance to object, address reasoned objections, then record the decision where it can be found. The bigger or harder to reverse the change, the longer and wider the invitation. Discussions are for deliberation, issues for actionable work, and pull requests for reviewable changes.
+
 ## Stewarding a shared commons
 
 Three principles guide how we look after the work we share:

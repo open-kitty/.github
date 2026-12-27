@@ -38,5 +38,6 @@ We commit to practising [Sociocracy 3.0](https://sociocracy30.org/) to govern ou
 - [Our guiding principles](https://github.com/open-kitty/.github/blob/main/foundation/CREED.md)
 - [How we govern ourselves](https://github.com/open-kitty/.github/blob/main/foundation/GOVERNANCE.md)
 - [Our architectural direction and way of working](https://github.com/open-kitty/wayfinder)
+- [Community discussions](https://github.com/orgs/open-kitty/discussions): ask, propose and decide in the open
 
 We take the work seriously. We needn't take ourselves quite so seriously.

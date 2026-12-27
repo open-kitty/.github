@@ -85,6 +85,8 @@ Read [our history and lineage](foundation/HISTORY.md) for the account of where w
 
 You need not share every opinion, use every tool or be an AI enthusiast to contribute. Bring a useful idea, a question, a bug report, a well-tested change, a better explanation or a different perspective.
 
+Start in our [community discussions](https://github.com/orgs/open-kitty/discussions): they are public, and posting needs a GitHub account.
+
 If something we make helps you work better, that is a good outcome even if you never adopt anything else from Open Kitty.
 
 **We take the work seriously. We needn't take ourselves quite so seriously.**
