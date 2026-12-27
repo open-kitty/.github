@@ -71,7 +71,7 @@ Our [creed](foundation/CREED.md) develops these commitments without prescribing 
 
 We are committed to practising [Sociocracy 3.0 (S3)](https://sociocracy30.org/) in the governance of our community. Our [governance principles](foundation/GOVERNANCE.md) describe this commitment and how we intend to apply it as Open Kitty evolves.
 
-A community Code of Conduct is being established with our founding members, through the same S3 practices. Until it is agreed, we ask everyone to participate with respect and good faith.
+Our [Code of Conduct](CODE_OF_CONDUCT.md) applies in every Open Kitty space. The Operator adopted it as an initial code on 27 December 2026; it is open to amendment by consent.
 
 ## Our roots
 
