@@ -29,7 +29,7 @@ Open Kitty grew out of [Spec Kitty](https://github.com/open-kitty/spec-kitty), a
 
 Use what helps. Leave what does not. Improve what you can.
 
-We commit to practising [Sociocracy 3.0](https://sociocracy30.org/) to govern our community. A community Code of Conduct is being established with our founding members, through the same S3 practices. Until it is agreed, we ask everyone to participate with respect and good faith.
+We commit to practising [Sociocracy 3.0](https://sociocracy30.org/) to govern our community. Our [Code of Conduct](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md) applies in every Open Kitty space. The Operator adopted it as an initial code on 27 December 2026; it is open to amendment by consent.
 
 ## Where to start
 
