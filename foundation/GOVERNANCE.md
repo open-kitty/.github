@@ -63,7 +63,7 @@ We want people to build businesses with Open Kitty and our tools, and we don't w
 | [Spec Kitty](https://github.com/open-kitty/spec-kitty) (the core) | Transitioning from MIT to the [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12) or later |
 | [Charter](https://github.com/open-kitty/spec-kitty-charter) | Transitioning from MIT to the EUPL-1.2 or later |
 | [Events](https://github.com/open-kitty/spec-kitty-events) | Transitioning from MIT to the EUPL-1.2 or later |
-| [Doc Kitty](https://github.com/open-kitty/doc-kitty) | Transitioning from MIT to the EUPL-1.2 or later |
+| [Doc Kitty](https://github.com/open-kitty/doc-kitty) | EUPL-1.2 or later; releases up to v0.9.1 remain available under MIT |
 | [Open Packs](https://github.com/open-kitty/open-packs) | MIT, unchanged |
 
 The move to the EUPL was decided by consent in circle: it was proposed to the community, discussed, and no objections were raised ([recorded on 27 December 2026](https://github.com/open-kitty/wayfinder/blob/main/docs/context/operator-decision-2026-12-27-eupl-licensing.md)). The components are licensed "EUPL-1.2 or later", so the EUPL's own upgrade clause lets them move to a later version of the EUPL (Article 5). Each component listed as transitioning remains under the MIT licence until its licence change is merged. Each repository's own licence file is authoritative for that repository, including those not listed here.
