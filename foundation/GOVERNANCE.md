@@ -32,6 +32,52 @@ Our [creed](CREED.md) expresses why we work together. S3 provides the principal 
 
 A community Code of Conduct is being established with our founding members, through the same S3 practices. Until it is agreed, we ask everyone to participate with respect and good faith. The responsibility to protect people will not be contingent on obtaining consent from a person whose behaviour is being addressed.
 
+## Stewarding a shared commons
+
+Three principles guide how we look after the work we share:
+
+- **Independence without historical amnesia.** We are independent of Spec Kitty, Inc., and we keep the history, the earlier copyright notices and the credit of everyone who contributed.
+- **Reciprocity without exclusion.** Improvements to the shared work flow back to everyone, and nobody is shut out because they also build something of their own.
+- **Stewardship without entitlement.** Looking after the commons gives us responsibilities towards it, not ownership of it or a claim over what others build with it.
+
+In short: make participation permissive, make improvements to the commons reciprocal, and make the boundary explicit.
+
+### Everyone is welcome to build on it
+
+We welcome commercial participation. You may use our tools at work, build independent proprietary integrations with them, offer services around them and build businesses on the ecosystem. Community contributions are just as welcome, whether they come from individuals, volunteers or companies. You do not need our permission to do any of this, and doing it does not imply our endorsement.
+
+### A community, not an organisation
+
+Open Kitty is a community of contributors. It is not a legal entity: there is no Open Kitty foundation, company or non-profit association. We pursue a non-profit purpose and aspire to non-profit stewardship of the commons, and that is an ambition, not a description of an existing body. If a formal organisation is ever established, we will say so when it exists.
+
+Spec Kitty was developed under Spec Kitty, Inc., which released it and the related repositories as open source under the MIT licence. In December 2026, with the authorisation of the company's leadership, the project repositories moved to the independent Open Kitty organisation on GitHub. [Our history](HISTORY.md) tells that story in full.
+
+## How our work is licensed
+
+Our licensing differs by component, according to what each is for.
+
+| Component | Licence |
+| --- | --- |
+| [Spec Kitty](https://github.com/open-kitty/spec-kitty) (the core) | Transitioning from MIT to the [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12) |
+| [Charter](https://github.com/open-kitty/spec-kitty-charter) | Transitioning from MIT to the EUPL-1.2 |
+| [Events](https://github.com/open-kitty/spec-kitty-events) | Transitioning from MIT to the EUPL-1.2 |
+| [Doc Kitty](https://github.com/open-kitty/doc-kitty) | Transitioning from MIT to the EUPL-1.2 |
+| [Open Packs](https://github.com/open-kitty/open-packs) | MIT, unchanged |
+
+The changes to the EUPL-1.2 are under review. Until a component's change is merged, it remains under the MIT licence. Each repository's own licence file is authoritative for that repository, including those not listed here.
+
+### What stays as it was
+
+Code released under the MIT licence remains available under the MIT licence. The new licence applies to later versions and does not withdraw any earlier grant. We keep the earlier copyright notices, including those of Spec Kitty, Inc., and the attribution of everyone who contributed.
+
+### Where the boundary lies
+
+Our intent is that the EUPL's reciprocity applies to modified versions of these works that are distributed or offered as a network service: if you change one of them and share it in either of those ways, you make the source code of your modified version available on the terms the EUPL sets out.
+
+Separate works that only interface with them are not affected. Integrations, packs and tools that call their APIs or command-line interfaces remain yours, under whatever licence you choose. Using the tools, at work or commercially, does not by itself bring your own work under the EUPL.
+
+This section describes our intent, not legal advice. The licence texts are what apply; if you need certainty for your situation, consult a lawyer.
+
 ## Evolving this foundation
 
 As Open Kitty grows, we will establish explicit domains, decision authority and stewardship arrangements through the same principles. We do not present future structures as if they were already in place. The articles of any future formal organisation and its actual responsibilities will need to be established separately and consistently with applicable requirements.
