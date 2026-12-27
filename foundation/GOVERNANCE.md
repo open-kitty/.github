@@ -66,9 +66,9 @@ We want people to build businesses with Open Kitty and our tools, and we don't w
 
 | Component | Licence |
 | --- | --- |
-| [Spec Kitty](https://github.com/open-kitty/spec-kitty) (the core) | Transitioning from MIT to the [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12) or later |
+| [Spec Kitty](https://github.com/open-kitty/spec-kitty) (the core) | [EUPL-1.2](https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12) or later; releases up to v4.0.0rc9 remain available under MIT |
 | [Charter](https://github.com/open-kitty/spec-kitty-charter) | Transitioning from MIT to the EUPL-1.2 or later |
-| [Events](https://github.com/open-kitty/spec-kitty-events) | Transitioning from MIT to the EUPL-1.2 or later |
+| [Events](https://github.com/open-kitty/spec-kitty-events) | EUPL-1.2 or later; releases up to v12.0.0 (the package) and service-v0.1.0-rc.5 (the service) remain available under MIT |
 | [Doc Kitty](https://github.com/open-kitty/doc-kitty) | EUPL-1.2 or later; releases up to v0.9.1 remain available under MIT |
 | [Open Packs](https://github.com/open-kitty/open-packs) | MIT, unchanged |
 
