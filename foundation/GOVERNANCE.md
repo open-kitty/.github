@@ -30,7 +30,7 @@ We will introduce and adapt the patterns described in the [S3 Practical Guide](h
 
 Our [creed](CREED.md) expresses why we work together. S3 provides the principal approach to how we organise that collaboration. [Wayfinder](https://github.com/open-kitty/wayfinder) describes our evolving approach to engineering, including Objective & Collaboration-Driven Development (OCDD). These are related, but they serve different purposes.
 
-Our [Code of Conduct](../CODE_OF_CONDUCT.md) applies in every Open Kitty space. The Operator adopted it as an initial code on 27 December 2026; it is open to amendment by consent. The responsibility to protect people will not be contingent on obtaining consent from a person whose behaviour is being addressed.
+Our [Code of Conduct](../CODE_OF_CONDUCT.md) applies in every Open Kitty space. The organisation owner adopted it as an initial code on 27 December 2026; it is open to amendment by consent. The responsibility to protect people will not be contingent on obtaining consent from a person whose behaviour is being addressed.
 
 ## Where we deliberate
 

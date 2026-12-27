@@ -34,7 +34,7 @@ We do not expect everybody to love the same things, work in the same way, or tur
 
 For the governance of our community, we commit to practising [Sociocracy 3.0 (S3)](https://sociocracy30.org/). Our [governance principles](GOVERNANCE.md) explain how this commitment translates into decisions, delegated authority and adaptation.
 
-Our [Code of Conduct](../CODE_OF_CONDUCT.md) applies in every Open Kitty space. The Operator adopted it as an initial code on 27 December 2026; it is open to amendment by consent.
+Our [Code of Conduct](../CODE_OF_CONDUCT.md) applies in every Open Kitty space. The organisation owner adopted it as an initial code on 27 December 2026; it is open to amendment by consent.
 
 Our approach is informed by the architectural and collaborative work recorded in [Wayfinder](https://github.com/open-kitty/wayfinder). In particular, its [Objective & Collaboration-Driven Development](https://github.com/open-kitty/wayfinder/blob/main/docs/context/methodology.md) direction offers a practical way to respect shared objectives, explicit expectations and contextual judgement:
 
