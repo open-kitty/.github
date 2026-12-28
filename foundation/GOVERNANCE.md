@@ -1,3 +1,7 @@
+---
+description: "How we govern and organise ourselves with Sociocracy 3.0: putting it into practice, where we deliberate, stewarding a shared commons, licensing, and how our governance evolves."
+---
+
 # How we govern ourselves
 
 Open Kitty commits to practising [Sociocracy 3.0 (S3)](https://sociocracy30.org/) as the foundation for how we govern and organise our community.
