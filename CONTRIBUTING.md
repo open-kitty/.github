@@ -13,7 +13,7 @@ This guide applies to every Open Kitty repository that has no contributing guide
 | [Open Packs](https://github.com/open-kitty/open-packs) | [CONTRIBUTING.md](https://github.com/open-kitty/open-packs/blob/main/CONTRIBUTING.md) |
 | [Wayfinder](https://github.com/open-kitty/wayfinder) | [CONTRIBUTING.md](https://github.com/open-kitty/wayfinder/blob/main/CONTRIBUTING.md) |
 
-Our [Code of Conduct](CODE_OF_CONDUCT.md) applies in every Open Kitty space. Our [creed](foundation/CREED.md) and [how we govern ourselves](foundation/GOVERNANCE.md) explain what we value and how we decide.
+Our [Code of Conduct](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md) applies in every Open Kitty space. Our [creed](https://github.com/open-kitty/.github/blob/main/foundation/CREED.md) and [how we govern ourselves](https://github.com/open-kitty/.github/blob/main/foundation/GOVERNANCE.md) explain what we value and how we decide.
 
 ## Where things go
 
@@ -23,11 +23,11 @@ Our [Code of Conduct](CODE_OF_CONDUCT.md) applies in every Open Kitty space. Our
 | Propose or object to how we organise and decide | The [Governance](https://github.com/orgs/open-kitty/discussions/categories/governance) category of the discussions |
 | Report a defect or ask for a specific, actionable change | An issue in the repository concerned |
 | Offer a change that can be reviewed | A pull request in the repository concerned |
-| Report a security vulnerability | Privately, as our [security policy](SECURITY.md) describes. Never in a public issue or discussion |
-| Report harassment or another conduct concern | Privately, as the Code of Conduct's [how to report](CODE_OF_CONDUCT.md#how-to-report) describes |
-| Report an accessibility barrier | As our [accessibility statement](ACCESSIBILITY.md) describes |
+| Report a security vulnerability | Privately, as our [security policy](https://github.com/open-kitty/.github/blob/main/SECURITY.md) describes. Never in a public issue or discussion |
+| Report harassment or another conduct concern | Privately, as the Code of Conduct's [how to report](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md#how-to-report) describes |
+| Report an accessibility barrier | As our [accessibility statement](https://github.com/open-kitty/.github/blob/main/ACCESSIBILITY.md) describes |
 
-[Getting help](SUPPORT.md) says where to find help. If you're unsure where something belongs, start a discussion: someone will help you move it on.
+[Getting help](https://github.com/open-kitty/.github/blob/main/SUPPORT.md) says where to find help. If you're unsure where something belongs, start a discussion: someone will help you move it on.
 
 ## Making a contribution
 
@@ -40,11 +40,11 @@ The pull request template asks for these four things: intent, approach, evidence
 
 Maintainers review contributions as they can. We don't promise response times. A review may ask for changes, suggest another home for the work, or explain why we won't take it. Disagreement is welcome; please give reasons.
 
-Archived repositories, those the [organisation README](README.md) lists as no longer maintained, and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)) aren't maintained and normally take no contributions. Their READMEs say so.
+Archived repositories, those the [organisation README](https://github.com/open-kitty/.github/blob/main/README.md) lists as no longer maintained, and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)) aren't maintained and normally take no contributions. Their READMEs say so.
 
 ## Contributions made with AI assistance
 
-AI-assisted contributions are welcome, on the same terms as any other. You are the contributor and you remain accountable for what you submit, as our Code of Conduct says of [artificial contributors](CODE_OF_CONDUCT.md#artificial-contributors).
+AI-assisted contributions are welcome, on the same terms as any other. You are the contributor and you remain accountable for what you submit, as our Code of Conduct says of [artificial contributors](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md#artificial-contributors).
 
 - Review and understand everything you submit, and be ready to explain and correct it.
 - Say when an agent or tool generated a substantial part of a contribution, for example with a `Co-authored-by` trailer or a note in the pull request. Keep authorship and attribution accurate.
@@ -55,7 +55,7 @@ An agent can't certify anything on your behalf, and using one transfers no right
 
 ## Rights and provenance
 
-Each repository's licence file says what licence that repository's work is under. Contributions are made under the same licence, inbound equals outbound, unless a file or a component says otherwise. The core tools (Spec Kitty, Charter, Events and Doc Kitty) are under the EUPL-1.2 or later; Open Packs and most other repositories are under the MIT licence. [How our work is licensed](foundation/GOVERNANCE.md#how-our-work-is-licensed) explains why.
+Each repository's licence file says what licence that repository's work is under. Contributions are made under the same licence, inbound equals outbound, unless a file or a component says otherwise. The core tools (Spec Kitty, Charter, Events and Doc Kitty) are under the EUPL-1.2 or later; Open Packs and most other repositories are under the MIT licence. [How our work is licensed](https://github.com/open-kitty/.github/blob/main/foundation/GOVERNANCE.md#how-our-work-is-licensed) explains why.
 
 - Only submit work that you have the right to submit under that licence.
 - Keep existing copyright notices, licence headers, NOTICE entries and author lines as they are.
@@ -67,9 +67,9 @@ This describes our practice, not legal advice; the licence texts and the DCO are
 
 ## Developer Certificate of Origin
 
-Repositories that carry a `DCO` file at their root require the [Developer Certificate of Origin 1.1](DCO) for new contributions. Today these are [Spec Kitty](https://github.com/open-kitty/spec-kitty), [Charter](https://github.com/open-kitty/spec-kitty-charter), [Events](https://github.com/open-kitty/spec-kitty-events) and [Doc Kitty](https://github.com/open-kitty/doc-kitty). In other repositories, signing off is welcome but not required, unless that repository's own guide says otherwise.
+Repositories that carry a `DCO` file at their root require the [Developer Certificate of Origin 1.1](https://github.com/open-kitty/.github/blob/main/DCO) for new contributions. Today these are [Spec Kitty](https://github.com/open-kitty/spec-kitty), [Charter](https://github.com/open-kitty/spec-kitty-charter), [Events](https://github.com/open-kitty/spec-kitty-events) and [Doc Kitty](https://github.com/open-kitty/doc-kitty). In other repositories, signing off is welcome but not required, unless that repository's own guide says otherwise.
 
-The DCO is a short statement that you have the right to submit your contribution under the project's licence. It is a certification of where the work comes from. It is not a licence, a copyright transfer, or a contributor licence agreement, and it gives no one the authority to relicense your work. A sign-off records your statement; it is not proof that the statement is true. Read [the full text](DCO) before you sign off: by signing off, you make its statements yourself.
+The DCO is a short statement that you have the right to submit your contribution under the project's licence. It is a certification of where the work comes from. It is not a licence, a copyright transfer, or a contributor licence agreement, and it gives no one the authority to relicense your work. A sign-off records your statement; it is not proof that the statement is true. Read [the full text](https://github.com/open-kitty/.github/blob/main/DCO) before you sign off: by signing off, you make its statements yourself.
 
 ### How to sign off
 

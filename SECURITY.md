@@ -6,7 +6,7 @@ Thank you for helping keep Open Kitty and the people who use it safe. This polic
 
 **Report privately. Never open a public issue, discussion or pull request about a vulnerability.**
 
-Contact the organisation owner, who currently handles security reports, through the routes marked **Privately** under [how to report](CODE_OF_CONDUCT.md#how-to-report) in the Code of Conduct. Don't use GitHub's **Report content** for this: it goes to repository maintainers and isn't meant for vulnerabilities. In your first message, say only that you have a security report and for which repository, and agree a private channel before you send any details.
+Contact the organisation owner, who currently handles security reports, through the routes marked **Privately** under [how to report](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md#how-to-report) in the Code of Conduct. Don't use GitHub's **Report content** for this: it goes to repository maintainers and isn't meant for vulnerabilities. In your first message, say only that you have a security report and for which repository, and agree a private channel before you send any details.
 
 GitHub's private vulnerability reporting isn't enabled for Open Kitty's repositories yet. When it is, a **Report a vulnerability** button will appear on the repository's **Security** tab, and this policy will say so.
 
@@ -39,12 +39,12 @@ In scope: the maintained repositories listed on the [ecosystem page](https://ope
 
 Out of scope:
 
-- archived repositories, those the [organisation README](README.md) lists as no longer maintained, and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)), which receive no fixes. You may still tell us about a serious problem in them, so that we can warn readers;
+- archived repositories, those the [organisation README](https://github.com/open-kitty/.github/blob/main/README.md) lists as no longer maintained, and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)), which receive no fixes. You may still tell us about a serious problem in them, so that we can warn readers;
 - vulnerabilities in third-party dependencies, which belong with their maintainers. Tell us too if one affects us;
 - the behaviour of AI coding agents or other tools that you run alongside ours, under their own settings. Spec Kitty's [security position](https://github.com/open-kitty/spec-kitty/blob/main/SECURITY-POSITION.md) describes where its boundaries lie.
 
 ## Not a security issue?
 
 - Bugs that don't put anyone at risk go to the repository's issues.
-- Harassment and other conduct concerns follow the Code of Conduct's [how to report](CODE_OF_CONDUCT.md#how-to-report). They aren't security reports, and a security report isn't handled as a conduct report.
-- Questions go to the [community discussions](https://github.com/orgs/open-kitty/discussions); see [getting help](SUPPORT.md).
+- Harassment and other conduct concerns follow the Code of Conduct's [how to report](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md#how-to-report). They aren't security reports, and a security report isn't handled as a conduct report.
+- Questions go to the [community discussions](https://github.com/orgs/open-kitty/discussions); see [getting help](https://github.com/open-kitty/.github/blob/main/SUPPORT.md).

@@ -33,7 +33,7 @@ We use the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/
 If something we make is hard or impossible for you to use, please tell us, even if you're not sure it's an accessibility problem.
 
 - **In public:** open an issue in the repository concerned (for a page on the organisation site, [open-kitty.github.io](https://github.com/open-kitty/open-kitty.github.io/issues)), or start a discussion in the [community discussions](https://github.com/orgs/open-kitty/discussions).
-- **In private:** if you'd rather not post in public, contact the organisation owner through the routes marked **Privately** in the Code of Conduct's [how to report](CODE_OF_CONDUCT.md#how-to-report), and say it's about accessibility.
+- **In private:** if you'd rather not post in public, contact the organisation owner through the routes marked **Privately** in the Code of Conduct's [how to report](https://github.com/open-kitty/.github/blob/main/CODE_OF_CONDUCT.md#how-to-report), and say it's about accessibility.
 
 Tell us the page or tool, what you were trying to do, what got in the way, and, if you're willing, what assistive technology or settings you use. You don't have to share anything about yourself that you'd rather not.
 
