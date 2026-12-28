@@ -1,3 +1,7 @@
+---
+description: "Where Open Kitty came from, what we learnt along the way, why we moved to Open Kitty, and what comes next."
+---
+
 # Our history and lineage
 
 Open Kitty is a continuation, not a clean slate. We want to retain the intellectual and engineering capital of the work that preceded it, including the contributions, experiments, mistakes and changes of judgement that made the present direction possible.
