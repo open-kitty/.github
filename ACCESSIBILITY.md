@@ -15,14 +15,15 @@ We use the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/
 
 ## What we do
 
-- The organisation site's continuous integration runs [axe](https://github.com/dequelabs/axe-core) on every published page against the WCAG 2.0, 2.1 and 2.2 A and AA rules, in the light and dark themes, at a wide and a narrow viewport, and fails the build on a new violation.
-- The sites are built with [Doc Kitty](https://github.com/open-kitty/doc-kitty), which carries its own accessibility checks, so a fix there reaches every site built with it.
-- The comments block at the foot of a page loads nothing from GitHub or giscus until you ask for it.
+- The organisation site's continuous integration runs [axe](https://github.com/dequelabs/axe-core) on every published page, with axe's WCAG 2.0 and 2.1 A and AA rules and its WCAG 2.2 AA rules, in the light and dark themes, at a wide and a narrow viewport. It fails the build on any violation other than the known upstream finding listed below.
+- The sites are built with [Doc Kitty](https://github.com/open-kitty/doc-kitty), which carries its own accessibility checks, so a fix there reaches each site once it updates to that release.
+- On our sites, the comments block at the foot of a page loads nothing from GitHub or giscus until you ask for it.
 
 ## Known limitations
 
 - The search button in the site header has a visible keyboard hint that axe reports as not matching the button's accessible name ("Search"). The markup comes from Starlight, the framework Doc Kitty builds on; it is tracked in [doc-kitty#567](https://github.com/open-kitty/doc-kitty/issues/567).
 - The comments block, once loaded, is a third-party widget (giscus) inside a frame. Its accessibility depends on giscus and GitHub. You can always comment in the linked discussion on GitHub instead.
+- The organisation site's check doesn't cover the project documentation sites, which rely on Doc Kitty's own tests and any checks of their own.
 - Automated checks don't cover our repositories' Markdown as rendered on GitHub, or the tools' command-line output.
 
 ## Report a barrier
@@ -30,7 +31,7 @@ We use the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/
 If something we make is hard or impossible for you to use, please tell us, even if you're not sure it's an accessibility problem.
 
 - **In public:** open an issue in the repository concerned (for a page on the organisation site, [open-kitty.github.io](https://github.com/open-kitty/open-kitty.github.io/issues)), or start a discussion in the [community discussions](https://github.com/orgs/open-kitty/discussions).
-- **In private:** if you'd rather not post in public, contact the organisation owner through the private routes in the Code of Conduct's [how to report](CODE_OF_CONDUCT.md#how-to-report), and say it's about accessibility.
+- **In private:** if you'd rather not post in public, contact the organisation owner through the routes marked **Privately** in the Code of Conduct's [how to report](CODE_OF_CONDUCT.md#how-to-report), and say it's about accessibility.
 
 Tell us the page or tool, what you were trying to do, what got in the way, and, if you're willing, what assistive technology or settings you use. You don't have to share anything about yourself that you'd rather not.
 

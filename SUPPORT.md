@@ -18,6 +18,6 @@ Before you ask, it often helps to read the project's documentation, which its RE
 
 ## What we don't support
 
-Archived repositories and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)) receive no fixes, releases or support. You're welcome to learn from them and to discuss them, but don't expect help with running them.
+Archived repositories, those the [organisation README](README.md) lists as no longer maintained, and the preserved research projects ([GapDB](https://github.com/open-kitty/gapdb) and [Model Atlas](https://github.com/open-kitty/model-atlas)) receive no fixes, releases or support. You're welcome to learn from them and to discuss them, but don't expect help with running them.
 
-To contribute rather than ask, see [CONTRIBUTING.md](CONTRIBUTING.md).
+To contribute rather than ask, see [how to contribute](CONTRIBUTING.md).
