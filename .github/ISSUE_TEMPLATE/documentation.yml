@@ -1,6 +1,10 @@
 name: Documentation
 description: Something in the documentation is missing, wrong, unclear or hard to use.
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions go to the [community discussions](https://github.com/orgs/open-kitty/discussions). Security problems follow the [security policy](https://github.com/open-kitty/.github/blob/main/SECURITY.md).
   - type: input
     id: where
     attributes:
