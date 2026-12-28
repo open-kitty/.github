@@ -23,6 +23,8 @@ We use the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/
 
 - The search button in the site header has a visible keyboard hint that axe reports as not matching the button's accessible name ("Search"). The markup comes from Starlight, the framework Doc Kitty builds on; it is tracked in [doc-kitty#567](https://github.com/open-kitty/doc-kitty/issues/567).
 - The comments block, once loaded, is a third-party widget (giscus) inside a frame. Its accessibility depends on giscus and GitHub. You can always comment in the linked discussion on GitHub instead.
+- Our checks are automated (axe in Chromium). We haven't yet tested with screen readers such as NVDA, JAWS or VoiceOver.
+- Doc Kitty has open follow-ups that affect our sites: [landmark names](https://github.com/open-kitty/doc-kitty/issues/572) and [share-image text alternatives](https://github.com/open-kitty/doc-kitty/issues/566).
 - The organisation site's check doesn't cover the project documentation sites, which rely on Doc Kitty's own tests and any checks of their own.
 - Automated checks don't cover our repositories' Markdown as rendered on GitHub, or the tools' command-line output.
 
