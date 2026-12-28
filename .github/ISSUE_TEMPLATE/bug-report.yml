@@ -1,0 +1,29 @@
+name: Bug report
+description: Something doesn't work as it should.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Don't report security vulnerabilities here**: follow the [security policy](https://github.com/open-kitty/.github/blob/main/SECURITY.md). Questions go to the [community discussions](https://github.com/orgs/open-kitty/discussions).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The smallest steps, command or example that shows the problem, if you have them.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: The version, release or commit, and anything about your setup that might matter (operating system, browser, tool versions).
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Logs, screenshots, links or ideas for a fix. Remove secrets and personal data first.

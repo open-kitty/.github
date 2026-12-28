@@ -1,0 +1,31 @@
+name: Capability proposal
+description: Propose a new capability or a change to how something works.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An idea that's still taking shape is welcome in [Ideas](https://github.com/orgs/open-kitty/discussions/categories/ideas) first. A proposal about how we organise and decide belongs in [Governance](https://github.com/orgs/open-kitty/discussions/categories/governance). An issue asks for consideration; it doesn't commit anyone to the work.
+  - type: textarea
+    id: need
+    attributes:
+      label: The need
+      description: Who needs this, and what can't they do, or do well, today?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: The outcome you're after
+      description: What would be true once it's done? How would someone know it works?
+    validations:
+      required: true
+  - type: textarea
+    id: ideas
+    attributes:
+      label: Ideas and alternatives
+      description: Any approach you have in mind, and alternatives you've considered, including doing nothing.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Links to discussions, evidence, related issues or prior art.
