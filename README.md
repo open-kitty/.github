@@ -13,6 +13,8 @@
 
 Open Kitty is an independent open-source initiative, organised around a non-profit purpose. We develop interoperable tools, architectural knowledge and adaptable ways of working that support purposeful collaboration, informed decision-making and individual contributor agency.
 
+**[Explore the ecosystem](https://open-kitty.github.io/ecosystem/)** · **[Join the community discussions](https://github.com/orgs/open-kitty/discussions)**
+
 ## Why we exist
 
 **Our purpose is to make working life better.**
