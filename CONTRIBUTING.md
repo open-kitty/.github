@@ -76,7 +76,7 @@ The DCO is a short statement that you have the right to submit your contribution
 Add a `Signed-off-by` line to each commit message:
 
 ```text
-Signed-off-by: Your Name <you@example.org>
+Signed-off-by: Ada <ada@example.org>
 ```
 
 Git adds it for you when you commit with `-s` (or `--signoff`), using your `user.name` and `user.email`:
@@ -91,11 +91,21 @@ git commit -s -m "Explain the change"
 
 ### If a sign-off is missing
 
-You can add it to your own branch and push again:
+You can add it to your own branch and push again. To sign off the last commit:
 
 ```sh
-git commit --amend --signoff                # the last commit
-git rebase --signoff <base>                 # every commit since <base>, e.g. upstream/main or HEAD~3
+git commit --amend --signoff
+```
+
+To sign off every commit since `<base>`, the commit your branch started from (for example `upstream/main` or `HEAD~3`):
+
+```sh
+git rebase --signoff <base>
+```
+
+Then push your branch again:
+
+```sh
 git push --force-with-lease
 ```
 
