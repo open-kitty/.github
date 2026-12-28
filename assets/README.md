@@ -50,7 +50,7 @@ Each repository keeps its own copy (`.github/assets/readme-banner.png`; in spec-
 
 ## Purple Paws II: further repository art
 
-Five further sets by Stijn Dejongh, generated with OpenAI image tools, December 2026: a social preview and a README banner for each of the five repositories below. Each image is a finished PNG under 1 MB, used as supplied: not regenerated, redrawn or reconstructed. Every set shows the repository's own scene with its title and the shield.
+Five further sets by Stijn Dejongh, generated with OpenAI image tools and approved by the Operator in December 2026: a social preview and a README banner for each of the five repositories below. Each image is a finished PNG under 1 MB, used as supplied: not regenerated, redrawn or reconstructed. Every set shows the repository's own scene with its title and the shield.
 
 The status column says where each repository stands. The art for preserved research shows what the repository studied; it does not mean the repository is adopted, maintained, released or supported.
 
@@ -91,6 +91,6 @@ The website's art complements the organisation card and does not replace it. The
 
 Model Atlas and the website keep their own copy of the banner (`.github/assets/readme-banner.png`), as the earlier banners do. Open Kitty Design and Pack Composer add theirs in their own repositories. GapDB is a Go module, and a module download would include every file in the repository, so its README links to the copy here instead of keeping one.
 
-### Credit
+### Licence
 
-The Purple Paws II illustrations are by Stijn Dejongh, generated with OpenAI image tools. They are displayed in Open Kitty's repositories and on its site. Don't put them in a published package or release asset. The shield in them keeps its own CC BY 4.0 licence (see above).
+The Purple Paws II illustrations are by Stijn Dejongh, generated with OpenAI image tools, and © the Open Kitty contributors, all rights reserved. They are displayed in Open Kitty's repositories and on its site only. No reuse licence is granted, and they are not covered by the licence of the repository that displays them. Don't put them in a published package or release asset. The shield in them keeps its own CC BY 4.0 licence (see above).
